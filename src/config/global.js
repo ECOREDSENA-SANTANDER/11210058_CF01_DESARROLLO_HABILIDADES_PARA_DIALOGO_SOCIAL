@@ -22,168 +22,120 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo:
+          'El diálogo social y la transformación constructiva del conflicto',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Conflicto sociolaboral: comprensión y lectura del contexto',
             hash: 't_1_1',
-          },
-          {
-            numero: '1.2',
-            titulo: 'Subtema 1',
-            hash: 't_1_2',
-          },
-          {
-            numero: '1.3',
-            titulo: 'Subtema 1',
-            hash: 't_1_3',
-          },
-          {
-            numero: '1.4',
-            titulo: 'Subtema 1',
-            hash: 't_1_4',
           },
         ],
       },
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo:
+          'Brújula del diálogo: cinco focos para orientar la concertación',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '2.1',
-            titulo: 'Subtema 1',
+            titulo: 'Generar confianza y focalizar el conflicto',
             hash: 't_2_1',
           },
           {
             numero: '2.2',
-            titulo: 'Subtema 1',
+            titulo: 'Liberar tensiones y decantar el diálogo',
             hash: 't_2_2',
           },
           {
             numero: '2.3',
-            titulo: 'Subtema 1',
+            titulo: 'Habilidades blandas para la concertación',
             hash: 't_2_3',
-          },
-          {
-            numero: '2.4',
-            titulo: 'Subtema 1',
-            hash: 't_2_4',
           },
         ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Marco institucional, normativo y modelos comparados',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '3.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Actores, referentes normativos e institucionales del diálogo social',
             hash: 't_3_1',
           },
           {
             numero: '3.2',
-            titulo: 'Subtema 1',
+            titulo: 'Modelos comparados de relaciones laborales',
             hash: 't_3_2',
-          },
-          {
-            numero: '3.3',
-            titulo: 'Subtema 1',
-            hash: 't_3_3',
-          },
-          {
-            numero: '3.4',
-            titulo: 'Subtema 1',
-            hash: 't_3_4',
           },
         ],
       },
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: '',
+        titulo: 'Habilidades para conversar, negociar y gestionar tensiones',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '4.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Inteligencia emocional, autorregulación y comunicación asertiva',
             hash: 't_4_1',
           },
           {
             numero: '4.2',
-            titulo: 'Subtema 1',
+            titulo:
+              'Comunicación no violenta y negociación basada en intereses',
             hash: 't_4_2',
           },
           {
             numero: '4.3',
-            titulo: 'Subtema 1',
+            titulo: 'Estilos conductuales como herramienta de autorreflexión',
             hash: 't_4_3',
-          },
-          {
-            numero: '4.4',
-            titulo: 'Subtema 1',
-            hash: 't_4_4',
           },
         ],
       },
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: '',
+        titulo: 'Del análisis a la concertación: formulación de propuestas',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '5.1',
-            titulo: 'Subtema 1',
+            titulo: 'Mapeo de actores, intereses y construcción de compromisos',
             hash: 't_5_1',
           },
           {
             numero: '5.2',
-            titulo: 'Subtema 1',
+            titulo: 'Viabilidad, corresponsabilidad y seguimiento de acuerdos',
             hash: 't_5_2',
-          },
-          {
-            numero: '5.3',
-            titulo: 'Subtema 1',
-            hash: 't_5_3',
-          },
-          {
-            numero: '5.4',
-            titulo: 'Subtema 1',
-            hash: 't_5_4',
           },
         ],
       },
       {
         nombreRuta: 'tema6',
         numero: '6',
-        titulo: '',
+        titulo: 'Caso integrador: el bloqueo en el campo La Esperanza',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '6.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Lectura del conflicto y aplicación de la brújula del diálogo',
             hash: 't_6_1',
           },
           {
             numero: '6.2',
-            titulo: 'Subtema 1',
+            titulo: 'Construcción y valoración de alternativas de concertación',
             hash: 't_6_2',
-          },
-          {
-            numero: '6.3',
-            titulo: 'Subtema 1',
-            hash: 't_6_3',
-          },
-          {
-            numero: '6.4',
-            titulo: 'Subtema 1',
-            hash: 't_6_4',
           },
         ],
       },

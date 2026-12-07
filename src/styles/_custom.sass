@@ -77,7 +77,15 @@ figcaption
 .img-a
   display: block
   margin: auto
-
+.caja-img
+  display: flex
+  align-items: center
+  justify-content: center
+  height: 100px
+  img
+    width: auto
+    max-width: 100%
+    max-height: 100%
 
 .bg1
   background-color: #FDF6F1
@@ -85,3 +93,243 @@ figcaption
     margin-left: -3.4rem
     .mx-lg-2
       margin-inline: 1.9rem 1.5rem !important
+
+.bg2
+  background-color: #F6DDC7 !important
+  border-radius: 20px
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease
+  &:hover
+    background-color: #70C3B7 !important
+    transform: translateY(-5px)
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+
+.bg3
+  background-color: #385F57
+
+
+
+
+
+
+
+
+
+
+.bloque-texto-g
+  &.color-terciario
+    background-color: #70C3B7
+  &.color-sec
+    background-color: #92844B
+  &.color-secund
+    background-color: #AFBFBC
+  &.color-t
+    background-color: #CBC9C0
+  &.color-tt
+    background-color: #F6DDC7
+
+
+
+
+
+.tit
+  background-color: #F4DD7D
+  border-radius: 50px
+  width: fit-content
+  padding: 9px 30px 9px 50px
+  position: relative
+  display: inline-flex
+  align-items: center
+  margin-left: 25px
+.tit img
+  width: 60px
+  height: 60px
+  position: absolute
+  top: 60%
+  left: -25px 
+  transform: translateY(-50%)
+  object-fit: contain
+  z-index: 1
+  @media only screen and (max-width: 1023px)
+    top: 50%
+    width: 55px
+    height: 55px
+
+.img-infografica.color-primario,
+.img-infografica-b.color-primario
+  .img-infografica__item__dot,
+  .img-infografica-b__item__dot
+    &:before,
+    &:after
+      background-color: red
+      opacity: 0.01
+.img-infografica.color-primario,
+.img-infografica-b.color-primario
+  .img-infografica__item__numero
+    color: black !important
+.tarjeta.color-acento-contenido
+  background-color: #0D2330
+
+.cajon.color-acento-botones
+  background-color: #FEFCF2
+  &:before 
+    background-color: #80221D
+
+.foto-pc
+  @media (max-width: 1300px)
+    display: none
+
+.color-acento-botones
+  .tabs-a__tab
+    padding: 12px 13px
+    font-size: 16px  
+    white-space: normal 
+    line-height: 1.4
+    min-height: 40px 
+  @media (min-width: 1200px) 
+    .col-xl-3
+      flex: 0 0 auto
+      width: 35%
+    .col-xl-9
+      flex: 0 0 auto
+      width: 65%
+.tabs-a__tab:last-child 
+  margin-bottom: 0 !important
+  background-color: #FDF6F1
+  color: black //para hover deja texto como se pide en activo
+.color-a
+  background-color: #FBF1CB
+.tabs-a.color-acento-botones .tabs-a__tab__selected 
+  background-color: #80221D !important
+  color: white !important
+.tabs-a.color-acento-botones .tabs-a__tab__selected:before 
+  background-color:  #80221D !important
+
+.acordion__accion__btn--a
+  background-color: #80221D
+  box-shadow: 0px 0px 7px 2px rgba(0,0,0,.3)
+.acordion .tarjeta--azull
+  background-color: #F4DD7D
+  //h3
+    color: white
+.acordion__accion__btn--a i, .acordion__accion__btn--b i .activ
+  color: white
+.acordion.activ .acordion__activo .acordion__accion__btn--a
+  background-color: #80221D
+  i
+    color: white !important
+.activ
+  .acordion__activo 
+    background-color: #70C3B7 !important
+    transition: all 0.3s ease-out
+    h3
+      color: black 
+
+.tarjeta-audio 
+  border: 3px solid
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto 
+  color: black
+.fst-italic 
+  font-style: normal !important
+.tarjeta.color-secundario i
+  color: #000
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto
+  color: black
+  font-style: normal !important
+.tarjeta.color-secundario * 
+  color: #000
+.tarjeta.color-primario * 
+    color: black
+
+.pasos-a__linea__esquina__linea 
+  border: 3px solid
+  width: 100%
+  position: relative
+  border-radius: 0px
+.pasos-a.color-primario .pasos-a__circle 
+  background-color: #80221D
+.pasos-a.color-primario .pasos-a__circle div 
+  color: $white
+.pasos-a.color-primario .pasos-a__numero::after
+  border-left-color: #E6D2D1
+.pasos-a.color-primario .pasos-a__linea .hor-line 
+  border-top-color: #E6D2D1
+.pasos-a.color-primario .pasos-a__linea__esquina__linea 
+  border-color:#E6D2D1
+@media only screen and (max-width: 767px)
+  .cel
+    display: none
+@media only screen and (min-width: 768px) and (max-width: 1023px)
+  .cel
+    display: none
+.col-1
+    flex: 0 0 auto
+    width: 1%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//////////////////////////////////////TABLAS////////////////////////////////////
+.bgw
+  background-color: #FFFFFF
+.tabla-a
+  --min: 500px
+  container-type: inline-size
+  overflow-x: auto
+  table
+    width: 100%
+    min-width: var(--min)
+    table-layout: auto
+  thead
+    border-top: 6px solid #E9AA74
+    color: #5D5D5D
+    background-color: #D7DFDD
+  th, td
+    overflow-wrap: normal
+    word-break: normal
+    hyphens: none
+    white-space: normal
+    vertical-align: top
+    text-align: left
+  th
+    padding: 16px 12px
+    border-color: #D7DFDD
+  td
+    padding: 15px 12px
+  //tbody td:first-child
+    font-weight: bold
+  
+  &.tab1
+    th:nth-child(1)
+      width: 20%
+    th:nth-child(2)
+      width: 35%
+    th:nth-child(3)
+      width: 45%
+  &.tab2
+    th:nth-child(1)
+      width: 14%
+    th:nth-child(2)
+      width: 30%
+    th:nth-child(3)
+      width: 28%
+    th:nth-child(4)
+      width: 28%

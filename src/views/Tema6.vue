@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 6
-      h1 
+      h1 Caso integrador: el bloqueo en el campo La Esperanza
 
 
 
@@ -19,24 +19,39 @@
       
     separador
     #t_6_1.titulo-segundo.mb-5
-      h2 
+      h2 6.1 Lectura del conflicto y aplicación de la brújula del diálogo
       
     separador
     #t_6_2.titulo-segundo.mb-5
-      h2 
+      h2 6.2 Construcción y valoración de alternativas de concertación
       
-    separador
-    #t_6_3.titulo-segundo.mb-5
-      h2 
-      
-    separador
-    #t_6_4.titulo-segundo.mb-5
-      h2 
 
 
 
 
 
+    .tit.mb-5(data-aos="fade-right")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 
+
+
+    .tit.mb-5(data-aos="fade-right")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 
+
+
+
+
+    .tit.mb-5(data-aos="fade-right")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 
+
+
+
+
+    .tit.mb-5(data-aos="fade-right")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 
 
 
 
