@@ -198,48 +198,114 @@
             .col-lg-8.text-start
               h4 Tratamiento de riesgos
               p.mb-0 El tratamiento comprende la definición de medidas para modificar o controlar los riesgos identificados. Estas pueden orientarse a fortalecer la coordinación, precisar responsabilidades, revisar recursos, establecer mecanismos de comunicación o definir acciones de contingencia, de acuerdo con las capacidades de los actores involucrados.
-            
+        figcaption jsdlkjds
+
+    .tit.mb-5(data-aos="fade-right")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 Seguimiento, indicadores y gobernanza
+
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-8
+        p.mb-4 La concertación no termina con la formulación o firma de un acuerdo. Es necesario establecer mecanismos que permitan verificar su implementación, identificar dificultades y realizar ajustes cuando existan circunstancias justificadas. La gobernanza del acuerdo determina quién convoca, quién registra los avances, con qué periodicidad se realiza el seguimiento, qué evidencias se revisan y cómo se gestionan los incumplimientos o modificaciones, fortaleciendo la transparencia y la corresponsabilidad entre los actores (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
+        .bg1.p-4
+          p.mb-0.mx-lg-2 Para ello pueden establecerse indicadores de gestión, como reuniones realizadas, participantes vinculados o compromisos ejecutados; e indicadores de resultado, como porcentaje de compromisos cumplidos o avance frente a las metas acordadas. Las actas, reportes, registros, certificados y documentos técnicos pueden constituirse en fuentes de verificación. El seguimiento debe incluir también un mecanismo para revisar plazos, responsabilidades o acciones cuando las condiciones que sustentaron el acuerdo se modifiquen.
+      .col-lg-4.d-none.d-lg-block
+        img(src='@/assets/curso/tema5/17.png')
+
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-4.d-none.d-lg-block
+        img(src='@/assets/curso/tema5/18.png')
+      .col-lg-8
+        p.mb-3 La Organización Internacional del Trabajo destaca que la aplicación de los acuerdos requiere la participación de los representantes de las partes involucradas. En los procesos de negociación colectiva, el seguimiento conjunto facilita verificar lo acordado y abordar las dificultades que surjan durante su implementación. Aunque no todos los acuerdos de concertación tienen la naturaleza jurídica de una convención colectiva, este principio de cooperación ofrece una orientación útil para organizar su seguimiento (ILO, 2015).
+        p.mb-0 Los mecanismos de seguimiento deben relacionarse con las características de los compromisos establecidos. Cuando se acuerdan actividades periódicas, es necesario identificar su frecuencia y las evidencias que permitan comprobar su realización. Cuando se establecen resultados esperados, resulta pertinente definir indicadores que permitan valorar los avances frente a las metas. Esta diferenciación contribuye a que el seguimiento no se limite a registrar reuniones, sino que también examine el cumplimiento de los resultados previstos.
 
 
-
-
-
-
-
-
-
-
-
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-8
+        p.mb-3 La gobernanza de un acuerdo, por su parte, permite establecer las responsabilidades relacionadas con su implementación y revisión. Definir quién convoca a los participantes, quién consolida la información, cómo se registran las decisiones y qué mecanismos se utilizarán para resolver dificultades favorece la continuidad del diálogo y la transparencia en el manejo de los compromisos.
+        p.mb-0 Por ello, la formalización de un acuerdo debe contemplar tanto las acciones que se ejecutarán como las condiciones necesarias para verificar su cumplimiento. Cuando surgen modificaciones justificadas, el seguimiento permite identificar los ajustes requeridos, comunicarlos a las partes y registrar las decisiones correspondientes. De esta manera, el acuerdo mantiene su carácter de instrumento de concertación durante la implementación, no solamente en el momento de su formulación.
+      .col-lg-4.d-none.d-lg-block
+        img(src='@/assets/curso/tema5/19.png')
 
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-      h3.mb-0 
+      h3.mb-0 Construcción de un pacto de convivencia y concertación
 
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-8
+        p.mb-3 La construcción de un pacto de convivencia y concertación permite integrar los elementos necesarios para formular una propuesta frente a una situación sociolaboral. Su estructura comprende la identificación del problema, el reconocimiento de los actores y sus intereses, la definición de objetivos y compromisos, el análisis de viabilidad y la determinación de mecanismos de seguimiento.
+        p.mb-3 Para estructurar el pacto, inicialmente se identifica el problema central y se reconocen los actores involucrados, sus intereses y las condiciones del contexto. Posteriormente, se establece el objetivo de concertación y se formulan compromisos verificables. Cada compromiso requiere una revisión básica de viabilidad normativa, técnica, económica, institucional, temporal y social, de manera que las acciones propuestas correspondan con las capacidades y competencias de los responsables.
+        p.mb-0 La estructuración del pacto se completa mediante la identificación de responsables, plazos, indicadores, fuentes de verificación y mecanismos de ajuste. La distribución de responsabilidades entre los actores debe relacionarse con los intereses identificados y con sus posibilidades reales de participación. De esta manera, el pacto constituye una herramienta para organizar acuerdos corresponsables y evitar que la concertación se reduzca al diligenciamiento de un formato.
+      .col-lg-4.d-none.d-lg-block
+        img(src='@/assets/curso/tema5/20.png')
 
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
+      .col-lg-12
+        .titulo-sexto.mb-4
+          h5 Tabla 3.
+          | Plantilla de aplicación: pacto de convivencia y concertación
+        .tabla-a.tab3.mb-0
+          table
+            thead
+              tr
+                th Sección
+                th Contenido mínimo
+            tbody
+              tr
+                td 1. Identificación y situación problemática.
+                td Nombre del pacto; descripción objetiva del conflicto; antecedentes relevantes; actores y roles.
+              tr
+                td 2. Principios de relacionamiento.
+                td Respeto, buena fe, no violencia, transparencia, escucha y reglas de participación.
+              tr
+                td 3. Objetivo de concertación.
+                td Resultado concreto que las partes buscan alcanzar mediante el acuerdo.
+              tr
+                td 4. Compromisos de las partes.
+                td Acciones específicas de los actores, indicando responsables, plazos y evidencias de cumplimiento.
+              tr
+                td 5. Acciones conjuntas.
+                td Actividades de cooperación orientadas a atender intereses compartidos y reducir las causas de tensión.
+              tr
+                td 6. Análisis de viabilidad.
+                td Revisión de las condiciones normativas, técnicas, económicas, institucionales, temporales y sociales necesarias para ejecutar los compromisos.
+              tr
+                td 7. Seguimiento e indicadores.
+                td Periodicidad, indicadores de gestión y resultado, fuentes de verificación y mecanismo de ajuste.
+              tr
+                td 8. Gobernanza y rol institucional.
+                td Instancia responsable del seguimiento; actores que convocan, registran o facilitan; entidades que acompañan o garantizan cuando corresponda.
+              tr
+                td 9. Cierre y validación.
+                td Fecha, participantes, compromisos pendientes, mecanismo de formalización y procedimiento para realizar ajustes.
 
-
-
-
+    p.mb-5 La plantilla constituye una herramienta pedagógica y debe adaptarse a las características, competencias institucionales y marco normativo aplicable a cada situación sociolaboral.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-      h3.mb-0 
+      h3.mb-0 Formalización del pacto de convivencia y concertación
 
+    .row.justify-content-center.align-items-center(data-aos="fade-right").mb-5
+      .col-lg-12
+        .bloque-texto-g.color-terciario.p-3.p-lg-5.p-md-4
+          .bloque-texto-g__img(
+            :style="{'background-image': `url(${require_src('@/assets/curso/tema5/21.png')})`}"
+          )
+          .bloque-texto-g__texto.p-lg-5.p-4
+            p.mb-0 La identificación de la situación problemática constituye el punto de partida de la propuesta. Su descripción debe permitir reconocer las circunstancias que originan la controversia y diferenciar los hechos verificables de las interpretaciones de los actores. También debe precisar el contexto y los antecedentes relevantes, evitando que el pacto se formule únicamente a partir de las manifestaciones visibles del conflicto.
+            br 
+            br 
+            p.mb-0 Los principios de relacionamiento establecen las condiciones generales que orientan la participación de las partes. El respeto, la buena fe, la transparencia y las reglas de participación contribuyen a definir expectativas compartidas sobre la manera en que se desarrollará el diálogo. Estos principios deben guardar relación con las condiciones de confianza y cooperación necesarias para sostener los compromisos.
 
+    p.mb-5 Por su parte, el objetivo de concertación debe responder al problema identificado y expresar el resultado que se busca alcanzar. Los compromisos permiten precisar las acciones que corresponden a los diferentes actores, mientras que las acciones conjuntas hacen visibles las responsabilidades compartidas orientadas a atender intereses comunes. Esta diferenciación permite reconocer las obligaciones particulares y los esfuerzos de cooperación que integran una propuesta.
 
-
-    .tit.mb-5(data-aos="fade-right")
-      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-      h3.mb-0 
-
-
-
-
-    .tit.mb-5(data-aos="fade-right")
-      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-      h3.mb-0 
-
+    .row.justify-content-center.align-items-center.mb-0
+      .col-lg-8
+        p.mb-3 El cierre y la validación permiten registrar las condiciones bajo las cuales se formalizan los acuerdos. En esta etapa se identifican los participantes, los compromisos pendientes, los mecanismos de formalización y los procedimientos previstos para realizar ajustes. Su importancia radica en mantener claridad respecto de las decisiones alcanzadas y facilitar su consulta durante la implementación.
+        p.mb-0 En conjunto, estos elementos contribuyen a que el pacto funcione como un instrumento de organización de la concertación. La OIT destaca la importancia de los mecanismos de cooperación y de la participación de las partes para implementar acuerdos y abordar las dificultades relacionadas con su cumplimiento (ILO, 2015).
+      .col-lg-4.d-none.d-lg-block
+        img(src='@/assets/curso/tema5/22.png')
 
 
 </template>
