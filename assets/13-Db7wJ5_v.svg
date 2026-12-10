@@ -1,0 +1,919 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261" height="145.905" viewBox="0 0 261 145.905">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_458319" data-name="Rectángulo 458319" width="199.333" height="137.989" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="Rectángulo_458216" data-name="Rectángulo 458216" width="147.152" height="99.14" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Trazado_1285135" data-name="Trazado 1285135" d="M331,277.023A115.621,115.621,0,0,1,344.187,261.3c6.685-6.669,12.877-5.609,21.744-5.243,5.148.213,10.075.905,14.459,3.854,5.063,3.405,8.653,9.14,14.464,11,5.762,1.846,11.989-.674,18.028-.306,9.354.57,17.524,9.1,17.685,18.474.113,6.584-3.209,13.089-1.947,19.552.683,3.5,2.654,6.6,3.8,9.972a18.044,18.044,0,0,1,.04,12.083,13.33,13.33,0,0,1-8.615,8.176c-3.463.95-7.182.251-10.71.923-6.458,1.23-11.112,6.693-16.636,10.255a30.99,30.99,0,0,1-23.371,4.125c-11.667-2.651-21.745-12.066-33.692-11.4-6.167.341-11.8,3.376-17.574,5.574s-12.506,3.521-17.935.577a21.218,21.218,0,0,1-6.025-5.4,60.378,60.378,0,0,1-8.694-14.162c-2.663-6.089-4.249-13.313-1.246-19.241,1.561-3.081,6.014-8.587,9.625-9.307,2.183-.435,4.369,1.068,6.667.828a15.612,15.612,0,0,0,6.157-2.419c7.829-4.668,13.652-11.618,18.547-19.14q1-1.536,2.048-3.041" transform="translate(-286.331 -255.762)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-0.273" y1="1.003" x2="-0.272" y2="1.003" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e4e3f3"/>
+      <stop offset="0.121" stop-color="#e4e3f3"/>
+      <stop offset="0.144" stop-color="#e2e3f3"/>
+      <stop offset="0.479" stop-color="#c7e5fa"/>
+      <stop offset="0.776" stop-color="#b6e6fe"/>
+      <stop offset="1" stop-color="#b0e6ff"/>
+    </linearGradient>
+    <clipPath id="clip-path-5">
+      <path id="Trazado_1285136" data-name="Trazado 1285136" d="M301.977,195.576a11.012,11.012,0,0,0-8.165,10.042,9.883,9.883,0,0,0,8.136,9.759,18.19,18.19,0,0,0,6.638-.754l7.161,3.617a11.93,11.93,0,0,0,7.861-5.265c1.585-2.488,1.936-6.275-.45-8.009-1.732-1.259-4.22-.937-6.028-2.085a12.57,12.57,0,0,1-2.72-3,12.692,12.692,0,0,0-9.691-4.643,11,11,0,0,0-2.742.342m-10.993-7.2a6.636,6.636,0,0,0-3.3,3.7,5.953,5.953,0,0,0-.043,4.165,4.474,4.474,0,0,0,3.035,2.746c1.391.326,3.187-.524,4.415-1.266a7.94,7.94,0,0,0,2.76-2.721,4.821,4.821,0,0,0,.785-3.055,4.893,4.893,0,0,0-2.727-3.605,5.5,5.5,0,0,0-2.391-.533,5.913,5.913,0,0,0-2.529.567" transform="translate(-287.281 -187.804)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="-0.816" y1="2.451" x2="-0.812" y2="2.451" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-6">
+      <path id="Trazado_1285137" data-name="Trazado 1285137" d="M1096.638,270.943a10.449,10.449,0,1,1,9.019,5.153,10.413,10.413,0,0,1-9.019-5.153m5.918-25.161-.652,3.3-3.535,1.191-2.49-2.149a14.811,14.811,0,0,0-2.771,1.885l1.058,3.162-2.464,2.811-3.26-.6a12.4,12.4,0,0,0-1.451,2.9,3.87,3.87,0,0,0,.377.449c.513.451,1.027.9,1.563,1.324a1.515,1.515,0,0,1,.553.691q-.177.919-.35,1.818l-.327,1.7-3.209,1.071a12.732,12.732,0,0,0,.307,3.365l.736.138,2.448.46,1.244,3.526-2.2,2.6a15.715,15.715,0,0,0,1.886,2.754l3.174-1.052c.946.85,1.962,1.578,2.82,2.515l-.6,3.1a7.826,7.826,0,0,0,2.921,1.542c.145-.143.317-.3.472-.471.475-.523.939-1.055,1.415-1.577.155-.169.333-.318.473-.45l3.58.686,1.085,3.216a12.081,12.081,0,0,0,3.348-.315l.672-3.217,3.477-1.233c.276.233.588.479.881.746.556.505,1.1,1.022,1.651,1.534.7-.414,2.655-1.8,2.8-1.917l-1.081-3.228,2.425-2.84,3.386.638,1.432-2.964c-.661-.6-1.339-1.14-1.961-1.706-.216-.2-.425-.4-.624-.6l.683-3.606,3.289-1.071-.125-1.834c-.034-.495-.067-.985-.1-1.484l-3.36-.672a34.806,34.806,0,0,1-1.148-3.59l2.107-2.486a15.106,15.106,0,0,0-1.842-2.8l-3.134,1.049c-.965-.767-1.949-1.62-2.888-2.482l.61-3.068c-.352-.512-1.233-.995-2.978-1.638l-2.183,2.542-3.664-.687-1.154-3.23a20.078,20.078,0,0,0-3.325.264" transform="translate(-1085.599 -245.519)" fill="#f4dd7d"/>
+    </clipPath>
+    <clipPath id="clip-path-7">
+      <path id="Trazado_1285138" data-name="Trazado 1285138" d="M142.584,571.7a7.775,7.775,0,1,1,7.751,4.632c-.212.017-.425.026-.637.026a7.749,7.749,0,0,1-7.115-4.658m5.851-15.586a25.827,25.827,0,0,1-2.747.522l-1.641-1.776a11.213,11.213,0,0,0-2.227,1.1l.49,2.4c-.652.642-1.369,1.289-2.089,1.9l-2.2-.726c-.409.213-.844.818-1.475,2.046l1.675,1.837-.836,2.637-2.483.558a14.9,14.9,0,0,0-.106,2.472l2.372.778.558,2.71-1.807,1.64a10.99,10.99,0,0,0,1.138,2.211l2.424-.494L141.327,578l-.736,2.346a9.211,9.211,0,0,0,2,1.33,2.856,2.856,0,0,0,.365-.237c.378-.337.756-.675,1.116-1.031a1.12,1.12,0,0,1,.559-.345l1.308.422,1.221.394.5,2.46a9.448,9.448,0,0,0,2.505.078l.168-.529.56-1.761,2.708-.6,1.713,1.858a11.645,11.645,0,0,0,2.2-1.14l-.489-2.432c.711-.62,1.339-1.3,2.106-1.85l2.23.719a5.809,5.809,0,0,0,1.4-2.012c-.092-.119-.192-.26-.3-.39-.342-.4-.692-.787-1.033-1.184-.111-.129-.2-.274-.289-.389l.828-2.575,2.467-.509a8.966,8.966,0,0,0,.07-2.494l-2.308-.785-.594-2.672c.2-.183.406-.39.628-.582.422-.364.852-.719,1.279-1.078-.241-.555-1.086-2.118-1.159-2.238l-2.474.5L158,559.237l.776-2.436-2.054-1.322c-.505.432-.96.883-1.433,1.29-.164.141-.331.277-.5.405l-2.594-.828-.492-2.518-1.362-.073-1.1-.06-.8,2.414" transform="translate(-134.774 -553.695)" fill="#f4dd7d"/>
+    </clipPath>
+    <clipPath id="clip-path-8">
+      <path id="Trazado_1285139" data-name="Trazado 1285139" d="M269.8,761.952a1.543,1.543,0,1,1,1.417.929,1.544,1.544,0,0,1-1.417-.929m.858-6.139a11.4,11.4,0,0,1-1.214.231l-.725-.785a4.949,4.949,0,0,0-.985.488l.217,1.062c-.288.284-.605.57-.923.841l-.974-.321c-.181.094-.373.362-.652.9l.741.812-.37,1.166-1.1.247a6.565,6.565,0,0,0-.047,1.093l1.048.344.247,1.2-.8.725a4.861,4.861,0,0,0,.5.977l1.072-.218.817.914-.325,1.037a4.067,4.067,0,0,0,.886.588,1.3,1.3,0,0,0,.161-.1c.167-.149.334-.3.493-.456a.5.5,0,0,1,.247-.153l.578.186.54.174.221,1.087a4.174,4.174,0,0,0,1.108.034l.322-1.012,1.2-.264.048.052.709.769a5.148,5.148,0,0,0,.972-.5l-.216-1.075c.314-.274.592-.576.931-.818l.986.318a2.569,2.569,0,0,0,.619-.89c-.041-.053-.085-.115-.135-.173-.151-.175-.306-.348-.457-.523-.049-.057-.09-.121-.128-.172l.366-1.138,1.09-.225a3.956,3.956,0,0,0,.031-1.1l-1.02-.347-.263-1.181c.087-.081.179-.172.278-.257.187-.161.377-.318.565-.477-.107-.245-.48-.936-.512-.99l-1.094.223-.828-.9.343-1.077-.908-.584c-.223.191-.424.39-.634.57-.073.062-.146.122-.222.179l-.474-.151-.673-.215L272.1,754.8l-1.089-.059-.353,1.067" transform="translate(-264.614 -754.746)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="-2.932" y1="2.069" x2="-2.921" y2="2.069" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f4ceb8"/>
+      <stop offset="0.094" stop-color="#f5d2bc"/>
+      <stop offset="0.579" stop-color="#f9e2cc"/>
+      <stop offset="0.952" stop-color="#fae8d2"/>
+      <stop offset="1" stop-color="#fae8d2"/>
+    </linearGradient>
+    <clipPath id="clip-path-9">
+      <path id="Trazado_1285140" data-name="Trazado 1285140" d="M1196.249,404.219c-.243,0-.441.127-.441.283v8.517c0,.2.378.3.6.159l2.531-1.627H1215.8c.244,0,.441-.127.441-.284V404.5c0-.156-.2-.283-.441-.283Z" transform="translate(-1195.808 -404.219)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-4" x1="-8.583" y1="8.649" x2="-8.576" y2="8.649" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d5b7ff"/>
+      <stop offset="1" stop-color="#b1edff"/>
+    </linearGradient>
+    <clipPath id="clip-path-11">
+      <rect id="Rectángulo_458224" data-name="Rectángulo 458224" width="16.912" height="0.704" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-13">
+      <path id="Trazado_1285141" data-name="Trazado 1285141" d="M155.528,385.484c-.244,0-.441.127-.441.283v6.766c0,.157.2.283.441.283h16.859l2.531,1.627c.221.142.6.041.6-.159v-8.517c0-.156-.2-.283-.441-.283Z" transform="translate(-155.087 -385.484)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-5" x1="-1.113" y1="8.95" x2="-1.106" y2="8.95" xlink:href="#linear-gradient-4"/>
+    <clipPath id="clip-path-17">
+      <path id="Trazado_1285142" data-name="Trazado 1285142" d="M852.4,90.592c-.244,0-.441.127-.441.283v6.766c0,.156.2.283.441.283h16.86l2.531,1.627c.221.142.6.041.6-.159V90.875c0-.157-.2-.283-.441-.283Z" transform="translate(-851.961 -90.592)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-6" x1="-6.115" y1="13.701" x2="-6.108" y2="13.701" xlink:href="#linear-gradient-4"/>
+    <clipPath id="clip-path-21">
+      <path id="Trazado_1285147" data-name="Trazado 1285147" d="M469.453,623.192a3.026,3.026,0,1,0,3.026-3.026,3.026,3.026,0,0,0-3.026,3.026" transform="translate(-469.453 -620.166)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-7" x1="-11.374" y1="7.773" x2="-11.35" y2="7.773" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fee34d"/>
+      <stop offset="1" stop-color="#f9b233"/>
+    </linearGradient>
+    <clipPath id="clip-path-23">
+      <path id="Trazado_1285149" data-name="Trazado 1285149" d="M406.055,335.272a.765.765,0,0,0-.758.772v56.3H509.785v-56.3a.765.765,0,0,0-.758-.772Z" transform="translate(-405.297 -335.272)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-8" x1="-0.598" y1="1.007" x2="-0.597" y2="1.007" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#885196"/>
+      <stop offset="0.304" stop-color="#bf71e3"/>
+      <stop offset="1" stop-color="#434a8b"/>
+    </linearGradient>
+    <clipPath id="clip-path-24">
+      <path id="Trazado_1285150" data-name="Trazado 1285150" d="M663.254,780.411v6.1a9.306,9.306,0,0,1-8.306,9.251H689.2a9.306,9.306,0,0,1-8.306-9.251v-6.1Z" transform="translate(-654.948 -780.411)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-9" x1="-2.804" y1="1.534" x2="-2.8" y2="1.534" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#91bae8"/>
+      <stop offset="0.394" stop-color="#e3eef9"/>
+      <stop offset="0.585" stop-color="#c3d7f2"/>
+      <stop offset="0.859" stop-color="#9bbae9"/>
+      <stop offset="1" stop-color="#8bafe6"/>
+    </linearGradient>
+    <clipPath id="clip-path-25">
+      <path id="Trazado_1285151" data-name="Trazado 1285151" d="M612.27,885.1c-.055,0-.109,0-.163.008-.3.03-.608.046-.918.046h-4.522a1.826,1.826,0,0,0,0,3.653h45.295a1.826,1.826,0,1,0,0-3.653h-4.522c-.31,0-.616-.016-.918-.046-.054-.005-.109-.008-.163-.008Z" transform="translate(-604.84 -885.096)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-10" x1="-1.812" y1="2.212" x2="-1.809" y2="2.212" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#91bae8"/>
+      <stop offset="1" stop-color="#91bae8"/>
+    </linearGradient>
+    <clipPath id="clip-path-26">
+      <path id="Trazado_1285152" data-name="Trazado 1285152" d="M405.3,722.937a1.972,1.972,0,0,0,1.953,1.99H509.323a1.972,1.972,0,0,0,1.953-1.99V713.4l-104.488-1.074-1.49-.829Z" transform="translate(-405.297 -711.494)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-11" x1="-0.561" y1="2.506" x2="-0.559" y2="2.506" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#aeccee"/>
+      <stop offset="0.175" stop-color="#aeccee"/>
+      <stop offset="0.391" stop-color="#a0c3eb"/>
+      <stop offset="0.686" stop-color="#95bce9"/>
+      <stop offset="1" stop-color="#91bae8"/>
+    </linearGradient>
+    <clipPath id="clip-path-27">
+      <path id="Trazado_1285153" data-name="Trazado 1285153" d="M416.218,335.271a.758.758,0,0,0-.758.758v55.24H519.948v-55.24a.758.758,0,0,0-.758-.758Z" transform="translate(-415.46 -335.271)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-12" x1="-0.583" y1="1.586" x2="-0.582" y2="1.586" xlink:href="#linear-gradient-8"/>
+    <clipPath id="clip-path-28">
+      <path id="Trazado_1285154" data-name="Trazado 1285154" d="M415.46,717.148v9.36a1.953,1.953,0,0,0,1.953,1.953H518a1.953,1.953,0,0,0,1.953-1.953v-9.36Z" transform="translate(-415.46 -717.148)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-13" x1="-0.583" y1="2.902" x2="-0.582" y2="2.902" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#91bae8"/>
+      <stop offset="0.327" stop-color="#e7f0fa"/>
+      <stop offset="0.429" stop-color="#cee0f5"/>
+      <stop offset="0.566" stop-color="#b3cfef"/>
+      <stop offset="0.705" stop-color="#a0c3eb"/>
+      <stop offset="0.848" stop-color="#95bce9"/>
+      <stop offset="1" stop-color="#91bae8"/>
+    </linearGradient>
+    <clipPath id="clip-path-30">
+      <rect id="Rectángulo_458249" data-name="Rectángulo 458249" width="1.839" height="1.839" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-31">
+      <path id="Trazado_1285156" data-name="Trazado 1285156" d="M767.433,348.617a.92.92,0,1,1-.919.92.92.92,0,0,1,.919-.92" transform="translate(-766.514 -348.617)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-14" x1="-61.121" y1="47.233" x2="-61.041" y2="47.233" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#885196"/>
+      <stop offset="1" stop-color="#434a8b"/>
+    </linearGradient>
+    <clipPath id="clip-path-32">
+      <path id="Trazado_1285157" data-name="Trazado 1285157" d="M447.205,375.036a.311.311,0,0,0-.311.312V419.16a.312.312,0,0,0,.311.312H541.58a.312.312,0,0,0,.313-.312V375.348a.313.313,0,0,0-.312-.312Z" transform="translate(-446.894 -375.036)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-15" x1="-0.69" y1="1.868" x2="-0.688" y2="1.868" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c297ff"/>
+      <stop offset="1" stop-color="#85c9ff"/>
+    </linearGradient>
+    <clipPath id="clip-path-33">
+      <path id="Trazado_1285159" data-name="Trazado 1285159" d="M.045,0,0,.045H.045Z" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-34">
+      <path id="Trazado_1285158" data-name="Trazado 1285158" d="M.923.923H.968L.923.968Z" transform="translate(-0.923 -0.923)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-36">
+      <rect id="Rectángulo_458254" data-name="Rectángulo 458254" width="94.998" height="44.437" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-37">
+      <path id="Trazado_1285160" data-name="Trazado 1285160" d="M460.908,375.036l-14.015,11.853v-10.6a1.258,1.258,0,0,1,1.258-1.257Zm61.45,44.437h18.276a1.257,1.257,0,0,0,1.257-1.257v-9.672c-6.495,3.636-13.239,7.411-19.533,10.93m19.533-41.458c-18.434,10.77-46.051,26.879-71.215,41.458h33.179c12.558-9.037,26.711-19.363,38.036-27.66Zm-36.272-2.979-49.125,25.173,37.677-25.173H485.5c-10.533,6.923-25.382,16.663-38.6,25.263v17.916a1.249,1.249,0,0,0,.183.65l75.171-43.829Z" transform="translate(-446.893 -375.036)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-16" x1="-0.69" y1="1.868" x2="-0.688" y2="1.868" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.215" stop-color="#fff"/>
+      <stop offset="1" stop-color="#85c9ff"/>
+    </linearGradient>
+    <clipPath id="clip-path-38">
+      <rect id="Rectángulo_458256" data-name="Rectángulo 458256" width="94.835" height="5.011" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-39">
+      <rect id="Rectángulo_458258" data-name="Rectángulo 458258" width="40.121" height="15.581" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-40">
+      <rect id="Rectángulo_458260" data-name="Rectángulo 458260" width="32.834" height="15.581" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-41">
+      <rect id="Rectángulo_458262" data-name="Rectángulo 458262" width="80.294" height="2.06" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-42">
+      <rect id="Rectángulo_458264" data-name="Rectángulo 458264" width="80.506" height="2.796" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-44">
+      <path id="Trazado_1285161" data-name="Trazado 1285161" d="M597.03,303.761l-24.952,40.966-1.243,2.04a3.488,3.488,0,0,0,2.98,5.3H626.2a3.488,3.488,0,0,0,2.98-5.3l-16.275-26.72-9.92-16.287a3.488,3.488,0,0,0-5.959,0" transform="translate(-570.321 -302.087)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-17" x1="-1.352" y1="1.874" x2="-1.35" y2="1.874" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ef7155"/>
+      <stop offset="0.513" stop-color="#ef7357"/>
+      <stop offset="0.698" stop-color="#ef7a5d"/>
+      <stop offset="0.829" stop-color="#ef8567"/>
+      <stop offset="0.935" stop-color="#ef9676"/>
+      <stop offset="1" stop-color="#efa583"/>
+    </linearGradient>
+    <clipPath id="clip-path-46">
+      <path id="Trazado_1285163" data-name="Trazado 1285163" d="M753.477,419.258l.675,11.472a2.156,2.156,0,0,0,4.3,0l.675-11.472a2.832,2.832,0,1,0-5.654,0" transform="translate(-753.472 -416.26)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-18" x1="-18.886" y1="4.664" x2="-18.861" y2="4.664" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-47">
+      <path id="Trazado_1285164" data-name="Trazado 1285164" d="M752.3,550.934a3,3,0,1,0,3-3,3,3,0,0,0-3,3" transform="translate(-752.303 -547.931)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-19" x1="-18.365" y1="9.596" x2="-18.341" y2="9.596" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-48">
+      <path id="Trazado_1285165" data-name="Trazado 1285165" d="M843.313,427.419s5.724.139,6.011-.133a5.9,5.9,0,0,0,.634-.861,32.266,32.266,0,0,1-4.657-.266c-2.23.1-1.988,1.26-1.988,1.26" transform="translate(-843.305 -426.159)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-20" x1="-17.921" y1="53.963" x2="-17.9" y2="53.963" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5e463d"/>
+      <stop offset="0.183" stop-color="#664a41"/>
+      <stop offset="0.461" stop-color="#7b564d"/>
+      <stop offset="0.799" stop-color="#9d6860"/>
+      <stop offset="1" stop-color="#b5756d"/>
+    </linearGradient>
+    <clipPath id="clip-path-49">
+      <path id="Trazado_1285166" data-name="Trazado 1285166" d="M1022.536,174.48l-.192.191a5.05,5.05,0,0,1,.162,1.17,6.818,6.818,0,0,0-1.416,3.577l2.652-3.331-.182-1.311a.445.445,0,0,0-.5-.41,1.537,1.537,0,0,0-.528.115" transform="translate(-1021.091 -174.365)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-21" x1="-44.969" y1="20.968" x2="-44.924" y2="20.968" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fdb3a6"/>
+      <stop offset="0.139" stop-color="#f9ada0"/>
+      <stop offset="0.626" stop-color="#ee9d91"/>
+      <stop offset="1" stop-color="#ea978c"/>
+    </linearGradient>
+    <clipPath id="clip-path-50">
+      <path id="Trazado_1285167" data-name="Trazado 1285167" d="M956.051,424.119c-2.23.1-1.988,1.26-1.988,1.26s7,.139,7.29-.133c.252-.238.064-.809-.31-1.478a15.2,15.2,0,0,1-4.992.351" transform="translate(-954.055 -423.768)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-22" x1="-17.942" y1="43.35" x2="-17.924" y2="43.35" xlink:href="#linear-gradient-20"/>
+    <clipPath id="clip-path-52">
+      <path id="Trazado_1285169" data-name="Trazado 1285169" d="M946.5,198.415c-1.067.533-5.284,3.044-5.284,3.63a17.212,17.212,0,0,0,1.212,3.109l7.369-1.89,1.891-4.509,2.717-9.4c0-.145-.852-.643-.852-.643s-5.986,9.175-7.052,9.708" transform="translate(-941.215 -188.707)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-23" x1="-10.465" y1="6.708" x2="-10.454" y2="6.708" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b6d8af"/>
+      <stop offset="0.144" stop-color="#aad0ad"/>
+      <stop offset="0.709" stop-color="#81b4a6"/>
+      <stop offset="1" stop-color="#71a9a3"/>
+    </linearGradient>
+    <clipPath id="clip-path-54">
+      <path id="Trazado_1285171" data-name="Trazado 1285171" d="M891.1,279.637c-1.454,1.236-2.981,2.785,0,7.683a122.786,122.786,0,0,0,8.177,11.224,44.567,44.567,0,0,0,5.806-1.878l-8.165-12.214,11.926-1.465-4.436-5.122c-.218.028-11.853.537-13.307,1.773" transform="translate(-889.386 -277.864)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-24" x1="-6.232" y1="4.703" x2="-6.225" y2="4.703" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ef7155"/>
+      <stop offset="0.444" stop-color="#ef7457"/>
+      <stop offset="0.775" stop-color="#ef7d5c"/>
+      <stop offset="1" stop-color="#ef8962"/>
+    </linearGradient>
+    <clipPath id="clip-path-55">
+      <path id="Trazado_1285172" data-name="Trazado 1285172" d="M878.142,284.445c-1.745,1.6-7.344,15.27-7.344,15.27l5.745,1.808c1.745-2.555,5.666-10.316,5.666-10.316a45.7,45.7,0,0,0,6.987,0c4.34-.335,7.157-.59,9.526-2.618a9.728,9.728,0,0,0,2.545-3.49l-10.035-2.109s-.268,0-.729,0c-2.533,0-10.883.1-12.36,1.458" transform="translate(-870.798 -282.987)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-25" x1="-3.625" y1="3.017" x2="-3.62" y2="3.017" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff7f62"/>
+      <stop offset="0.634" stop-color="#f4a379"/>
+      <stop offset="1" stop-color="#efb283"/>
+    </linearGradient>
+    <clipPath id="clip-path-56">
+      <path id="Trazado_1285173" data-name="Trazado 1285173" d="M977.319,186.551a.815.815,0,0,0-.529.506c-.644,1.746-3.517,9.439-4.376,10.169a30.278,30.278,0,0,1-3.728,2.268s5.037,4.907,16.333,4.422c0,0,1.87-9.162-3.984-16.791a1.455,1.455,0,0,0-.872-.543,8.832,8.832,0,0,0-1.661-.177,4.27,4.27,0,0,0-1.183.147" transform="translate(-968.685 -186.404)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-26" x1="-7.804" y1="6.149" x2="-7.796" y2="6.149" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b6d8af"/>
+      <stop offset="0.052" stop-color="#afd3ae"/>
+      <stop offset="0.282" stop-color="#94c1a9"/>
+      <stop offset="0.516" stop-color="#80b4a6"/>
+      <stop offset="0.753" stop-color="#75aca4"/>
+      <stop offset="1" stop-color="#71a9a3"/>
+    </linearGradient>
+    <clipPath id="clip-path-57">
+      <path id="Trazado_1285174" data-name="Trazado 1285174" d="M906.015,280.956v1.172h11.466a.063.063,0,0,0,.063-.063v-1.045a.063.063,0,0,0-.063-.063Z" transform="translate(-906.015 -280.956)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-27" x1="-11.524" y1="82.569" x2="-11.511" y2="82.569" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#657abb"/>
+      <stop offset="0.006" stop-color="#657abb"/>
+      <stop offset="1" stop-color="#414763"/>
+    </linearGradient>
+    <clipPath id="clip-path-58">
+      <path id="Trazado_1285175" data-name="Trazado 1285175" d="M870.943,234.77a.144.144,0,0,0-.12.224l5.14,7.72h5.824l-5.246-7.881a.144.144,0,0,0-.12-.064Z" transform="translate(-870.798 -234.77)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-28" x1="-11.575" y1="13.035" x2="-11.562" y2="13.035" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#657abb"/>
+      <stop offset="0.006" stop-color="#657abb"/>
+      <stop offset="0.186" stop-color="#6276b3"/>
+      <stop offset="0.46" stop-color="#59699e"/>
+      <stop offset="0.79" stop-color="#4b567c"/>
+      <stop offset="1" stop-color="#414763"/>
+    </linearGradient>
+    <clipPath id="clip-path-60">
+      <path id="Trazado_1285177" data-name="Trazado 1285177" d="M989.475,195.509c-.97.291-2.036,9.017-3.272,10.1s-5.211.812-5.211.812l-.436,3.636s8.484,1.891,11-1.8.291-11.922,0-12.261a1.99,1.99,0,0,0-1.443-.58,2.226,2.226,0,0,0-.641.1" transform="translate(-980.555 -195.414)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-29" x1="-10.631" y1="6.615" x2="-10.62" y2="6.615" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b6d8af"/>
+      <stop offset="0.221" stop-color="#b1d5ae"/>
+      <stop offset="0.482" stop-color="#a3cbac"/>
+      <stop offset="0.763" stop-color="#8bbba7"/>
+      <stop offset="1" stop-color="#71a9a3"/>
+    </linearGradient>
+    <clipPath id="clip-path-62">
+      <path id="Trazado_1285179" data-name="Trazado 1285179" d="M1020.528,125.614s-2.683-1.034-2.78,2.586a5.313,5.313,0,0,0,2.941.388s-.332,7.7,1.736,10.577a8.333,8.333,0,0,1,2.909-1.713s-.638-2.936-.282-2.553a23.578,23.578,0,0,1,.921,2.836l.9-.315s-.512-2.681-.1-2.279a8.828,8.828,0,0,1,.4,1.859,8.351,8.351,0,0,1,2.618-.84s-3.04-11.6-7.15-11.6a3,3,0,0,0-2.118,1.057" transform="translate(-1017.748 -124.557)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-30" x1="-12.388" y1="8.196" x2="-12.376" y2="8.196" xlink:href="#linear-gradient-20"/>
+    <clipPath id="clip-path-63">
+      <path id="Trazado_1285180" data-name="Trazado 1285180" d="M424.747,552.808c-.686.1-1.974,2.826-1.974,2.826l1.33,1.249a25.3,25.3,0,0,1,2.105-1.454.178.178,0,0,0,.081-.22c-.2-.548-.923-2.4-1.5-2.4l-.038,0" transform="translate(-422.773 -552.805)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-31" x1="-12.36" y1="11.037" x2="-12.331" y2="11.037" xlink:href="#linear-gradient-21"/>
+    <clipPath id="clip-path-64">
+      <path id="Trazado_1285181" data-name="Trazado 1285181" d="M345.749,524.314l2.646,9.2c2.678,11.773,10.163-1.015,10.163-1.015l-1.694-2.2a9.822,9.822,0,0,1-4.779,1.555c-2.181-3.389-5.649-7.82-5.649-7.82Z" transform="translate(-345.749 -524.034)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-32" x1="-3.958" y1="2.879" x2="-3.947" y2="2.879" xlink:href="#linear-gradient-26"/>
+    <clipPath id="clip-path-65">
+      <path id="Trazado_1285182" data-name="Trazado 1285182" d="M294.837,889.891a.273.273,0,0,0,.267.269h7.3a.273.273,0,0,0,.261-.374,6.419,6.419,0,0,0-2.521-2.758l-5.29-.342c-.033.1-.027,2.438-.015,3.2" transform="translate(-294.827 -886.687)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-33" x1="-5.45" y1="2.274" x2="-5.431" y2="2.274" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-66">
+      <path id="Trazado_1285183" data-name="Trazado 1285183" d="M414.923,889.891a.273.273,0,0,0,.268.269h7.3a.273.273,0,0,0,.261-.374,6.419,6.419,0,0,0-2.521-2.758l-5.29-.342c-.033.1-.027,2.438-.015,3.2" transform="translate(-414.913 -886.687)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-34" x1="-7.67" y1="2.274" x2="-7.652" y2="2.274" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-67">
+      <path id="Trazado_1285184" data-name="Trazado 1285184" d="M285.742,604.946s-2.286,26.983-2.071,41.623h8.935s-.2-28.985.335-29.093,7.329,27.263,8.112,29.093h10.064s-13.1-37.817-14.61-41.623c-.093-.234-1.32-.313-2.915-.313-3.19,0-7.85.313-7.85.313" transform="translate(-283.657 -604.633)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-35" x1="-1.496" y1="1.176" x2="-1.491" y2="1.176" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5e463d"/>
+      <stop offset="0.297" stop-color="#745249"/>
+      <stop offset="0.913" stop-color="#ac7068"/>
+      <stop offset="1" stop-color="#b5756d"/>
+    </linearGradient>
+    <clipPath id="clip-path-68">
+      <path id="Trazado_1285185" data-name="Trazado 1285185" d="M286.577,855.01a.162.162,0,1,0,0,.323h7.957a.162.162,0,0,0,0-.323Z" transform="translate(-286.415 -855.01)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-36" x1="-5.088" y1="9.747" x2="-5.071" y2="9.747" xlink:href="#linear-gradient-35"/>
+    <clipPath id="clip-path-69">
+      <path id="Trazado_1285186" data-name="Trazado 1285186" d="M398.4,855.01a.162.162,0,0,0,0,.323h7.957a.162.162,0,1,0,0-.323Z" transform="translate(-398.243 -855.01)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-37" x1="-7.075" y1="9.747" x2="-7.057" y2="9.747" xlink:href="#linear-gradient-35"/>
+    <clipPath id="clip-path-70">
+      <path id="Trazado_1285187" data-name="Trazado 1285187" d="M317.743,509.856v0m2.457-1.975-1.343.088a.238.238,0,0,0-.234.225v1.354a.23.23,0,0,1-.186.218c-.27.064-.732.164-.693.091l-.584,1.014s2.05,2.523,2.117,2.523,2.523-3.169,2.23-3.371a3.521,3.521,0,0,0-.86-.337.229.229,0,0,1-.176-.215v-1.365a.24.24,0,0,0-.251-.226H320.2" transform="translate(-317.159 -507.88)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-38" x1="-10.022" y1="11.52" x2="-9.991" y2="11.52" xlink:href="#linear-gradient-21"/>
+    <clipPath id="clip-path-71">
+      <path id="Trazado_1285188" data-name="Trazado 1285188" d="M293.839,536.4H306.6s-4.145-13.986-4.629-14.654l-.743-.4-1.376,1.844-1.971-1.844h-.007c-.124,0-1.8.28-4.03,15.055" transform="translate(-293.839 -521.342)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-39" x1="-2.163" y1="3.281" x2="-2.155" y2="3.281" xlink:href="#linear-gradient-26"/>
+    <clipPath id="clip-path-73">
+      <path id="Trazado_1285191" data-name="Trazado 1285191" d="M308.733,468.222c-.1-.121-.786-1.418-.411-1.536a.711.711,0,0,1,.433-.013.063.063,0,0,0,.022,0h.008l.213,1.577h-.008a.055.055,0,0,0-.017,0,.446.446,0,0,1-.114.017.157.157,0,0,1-.126-.049m.618-4.8a2.118,2.118,0,0,0-1.879,1.15s-.007,3.517,1.636,4.485l.086.633a4.5,4.5,0,0,0,4.1.806c.744-.274.4-3.089.4-3.089s-.013.026-.019.04a1.9,1.9,0,0,1-1.65.851,9.153,9.153,0,0,1-2.411-.145c-.35-.073-.187-1.567-.187-1.567,1.636.1,3.948-1.773,3.953-1.777h0a2.689,2.689,0,0,0,.176-1.972s-3.117.543-4.206.586" transform="translate(-307.472 -462.84)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-40" x1="-6.097" y1="8.109" x2="-6.077" y2="8.109" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5e463d"/>
+      <stop offset="0.126" stop-color="#694c43"/>
+      <stop offset="1" stop-color="#b5756d"/>
+    </linearGradient>
+    <clipPath id="clip-path-74">
+      <path id="Trazado_1285192" data-name="Trazado 1285192" d="M327.245,552.309,311.131,563.82a1.073,1.073,0,1,0,1.2,1.781l16.114-11.512a1.073,1.073,0,1,0-1.2-1.781" transform="translate(-310.656 -552.126)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-41" x1="-2.312" y1="2.756" x2="-2.304" y2="2.756" xlink:href="#linear-gradient-28"/>
+    <clipPath id="clip-path-75">
+      <path id="Trazado_1285193" data-name="Trazado 1285193" d="M410.8,455.127a9.226,9.226,0,1,1,3.3.614,9.237,9.237,0,0,1-3.3-.614m-7.309-12.69a11.371,11.371,0,1,0,10.629-7.3,11.385,11.385,0,0,0-10.629,7.3" transform="translate(-402.735 -435.141)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-42" x1="-1.711" y1="2.398" x2="-1.707" y2="2.398" xlink:href="#linear-gradient-28"/>
+    <clipPath id="clip-path-76">
+      <path id="Trazado_1285194" data-name="Trazado 1285194" d="M416.248,461.193a10.191,10.191,0,1,1,3.642.678,10.2,10.2,0,0,1-3.642-.678m-6.062-13.245a10.405,10.405,0,1,0,9.727-6.677,10.419,10.419,0,0,0-9.727,6.677" transform="translate(-409.494 -441.271)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-43" x1="-1.833" y1="2.569" x2="-1.829" y2="2.569" xlink:href="#linear-gradient-13"/>
+    <clipPath id="clip-path-78">
+      <rect id="Rectángulo_458301" data-name="Rectángulo 458301" width="10.517" height="5.958" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-79">
+      <path id="Trazado_1285196" data-name="Trazado 1285196" d="M297.781,611.83l-.484,2.553a36.2,36.2,0,0,1,3.363,1.428.254.254,0,0,0,.327-.07c.517-.674,2.262-3.047,1.709-3.687a3.5,3.5,0,0,0-2.12-.4,26.6,26.6,0,0,0-2.8.179" transform="translate(-297.297 -611.651)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-44" x1="-6.411" y1="6.838" x2="-6.389" y2="6.838" xlink:href="#linear-gradient-21"/>
+    <clipPath id="clip-path-80">
+      <path id="Trazado_1285197" data-name="Trazado 1285197" d="M246.784,538.015c.418,4.144,8.289,4.088,8.235,3.982s.592-3.58.592-3.58l-2.422-1.264,1.565-3.172s2.2-6.4,2.1-8.047c0,0,0,0,0,0-.213,0-10.476,7.981-10.062,12.085" transform="translate(-246.772 -525.93)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-45" x1="-1.623" y1="3.551" x2="-1.615" y2="3.551" xlink:href="#linear-gradient-26"/>
+    <clipPath id="clip-path-81">
+      <path id="Trazado_1285198" data-name="Trazado 1285198" d="M309.761,519.552l2.583,3.4,1.09-1.958-1.864-2.22ZM313.435,521l1.231,1.958,1.265-3.586-1.248-.592Z" transform="translate(-309.761 -518.775)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-46" x1="-7.362" y1="14.818" x2="-7.338" y2="14.818" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#b6d8af"/>
+      <stop offset="0.139" stop-color="#b3d7b5"/>
+      <stop offset="0.561" stop-color="#acd6c0"/>
+      <stop offset="1" stop-color="#aad6c4"/>
+    </linearGradient>
+    <clipPath id="clip-path-82">
+      <path id="Trazado_1285199" data-name="Trazado 1285199" d="M191.057,910.373a2.941,2.941,0,0,0-2.941,2.941v1.553H354.71v-1.553a2.941,2.941,0,0,0-2.941-2.941Z" transform="translate(-188.116 -910.373)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-47" x1="-0.166" y1="1" x2="-0.165" y2="1" xlink:href="#linear-gradient-28"/>
+    <clipPath id="clip-path-83">
+      <path id="Trazado_1285201" data-name="Trazado 1285201" d="M1124.54,490.733l-.534.388-.019,1.8a.484.484,0,0,1-.377.446c-.091.025-.8.077-.825.118-.063.114.585.5.585.5l1.192,1.406,3.037-.659,1-.868-1.645-.334a.509.509,0,0,1-.436-.481l.029-2.716Z" transform="translate(-1122.781 -490.334)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-48" x1="-14.742" y1="7.172" x2="-14.729" y2="7.172" xlink:href="#linear-gradient-21"/>
+    <clipPath id="clip-path-85">
+      <path id="Trazado_1285203" data-name="Trazado 1285203" d="M1021.359,900.422a.28.28,0,0,0,.236.431h5.236a.851.851,0,0,0,.735-.414,10.661,10.661,0,0,0,.519-1.055c-3.146.515-3.965-.1-3.965-.1-.081,0-.16-.005-.236-.005a2.758,2.758,0,0,0-2.524,1.148" transform="translate(-1021.315 -899.274)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-49" x1="-21.872" y1="3.877" x2="-21.851" y2="3.877" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-86">
+      <path id="Trazado_1285204" data-name="Trazado 1285204" d="M1131.389,899.939a.279.279,0,0,0,.271.35h4.865a.679.679,0,0,0,.676-.634c.021-.314.041-.625.061-.934a8.443,8.443,0,0,1-3.74-.164c-1.566.139-2.01.918-2.134,1.382" transform="translate(-1131.38 -898.557)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-50" x1="-28.011" y1="3.593" x2="-27.986" y2="3.593" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-88">
+      <path id="Trazado_1285207" data-name="Trazado 1285207" d="M1051.144,601.611c-.83.764-7.472,38.157-7.472,38.157h6.124c2.418-4.836,4.563-20.525,5.669-25.66a.229.229,0,0,1,.452.036c.339,5.993,1.35,25.624,1.35,25.624h6.642c.415-4.463-1.453-38.542-1.453-38.542s-2.595-.094-5.305-.094c-2.736,0-5.591.1-6.008.479" transform="translate(-1043.672 -601.132)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-51" x1="-7.41" y1="1.29" x2="-7.403" y2="1.29" xlink:href="#linear-gradient-35"/>
+    <clipPath id="clip-path-89">
+      <path id="Trazado_1285208" data-name="Trazado 1285208" d="M1090.757,510.719a10.515,10.515,0,0,0-1.557.311,59.243,59.243,0,0,0-4.581,16.892s11.127.422,13.566-.045c0,0-.63-15.255-1.979-16.414,0,0-.311-.484-1.868-.744,0,0-2.387,2.283-3.581,0" transform="translate(-1084.619 -510.719)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-52" x1="-11.724" y1="3.58" x2="-11.714" y2="3.58" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#efecf7"/>
+      <stop offset="0.244" stop-color="#dee4f8"/>
+      <stop offset="0.723" stop-color="#c2d5fa"/>
+      <stop offset="1" stop-color="#b7d0fb"/>
+    </linearGradient>
+    <clipPath id="clip-path-90">
+      <path id="Trazado_1285209" data-name="Trazado 1285209" d="M1164,516.39s2.131,7.662,4,9.344a1.632,1.632,0,0,0,.571-1.033c.1-1.5-2.75-8.425-4.93-8.908Z" transform="translate(-1163.635 -515.792)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-53" x1="-33.899" y1="6.272" x2="-33.869" y2="6.272" xlink:href="#linear-gradient-52"/>
+    <clipPath id="clip-path-92">
+      <path id="Trazado_1285211" data-name="Trazado 1285211" d="M1050.7,523.947c-.363,4.619,11.157,4.377,11.105,4.187s0-4.6,0-4.6-6.132.088-5.557-1.072,2.153-4.069,2.153-4.069,2.263-3.318,1.848-5.55c0,0-9.186,6.487-9.549,11.105" transform="translate(-1050.687 -512.842)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-54" x1="-13.343" y1="3.993" x2="-13.33" y2="3.993" xlink:href="#linear-gradient-52"/>
+    <clipPath id="clip-path-93">
+      <path id="Trazado_1285212" data-name="Trazado 1285212" d="M1129.707,448.993l-.389-.441s-.75,1.6-.491,2.28l.673-.593a7.613,7.613,0,0,0,1.92,2.543l.13-.519a8.308,8.308,0,0,1,.856,2.8c.011.267,1.842-.786,2.205-3.221l-.519.523a6.43,6.43,0,0,0-1.375-3.425l-.078.519a4.326,4.326,0,0,0-2.75-1.557Z" transform="translate(-1128.772 -447.903)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-55" x1="-27.358" y1="9.735" x2="-27.334" y2="9.735" xlink:href="#linear-gradient-17"/>
+    <clipPath id="clip-path-95">
+      <path id="Trazado_1285214" data-name="Trazado 1285214" d="M1141.333,520.38s-.623,9.795,2.075,10.225a7.2,7.2,0,0,0,5.5-1.391c-1.865-1.682-4-9.344-4-9.344Z" transform="translate(-1141.271 -519.87)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-56" x1="-11.993" y1="4.951" x2="-11.982" y2="4.951" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#efecf7"/>
+      <stop offset="0.271" stop-color="#ebeaf7"/>
+      <stop offset="0.535" stop-color="#dfe4f8"/>
+      <stop offset="0.796" stop-color="#ccdafa"/>
+      <stop offset="1" stop-color="#b7d0fb"/>
+    </linearGradient>
+  </defs>
+  <g id="Grupo_1209247" data-name="Grupo 1209247" transform="translate(-1017.685 -6617.095)">
+    <g id="Grupo_1209246" data-name="Grupo 1209246">
+      <g id="Grupo_1209200" data-name="Grupo 1209200">
+        <rect id="Rectángulo_454987" data-name="Rectángulo 454987" width="261" height="145" rx="25" transform="translate(1017.685 6618)" fill="#fbf1cb"/>
+        <g id="Grupo_1208857" data-name="Grupo 1208857" transform="translate(1036 6617.095)">
+          <g id="Grupo_1208856" data-name="Grupo 1208856" clip-path="url(#clip-path)">
+            <g id="Grupo_1208658" data-name="Grupo 1208658">
+              <g id="Grupo_1208657" data-name="Grupo 1208657" clip-path="url(#clip-path)">
+                <g id="Grupo_1208656" data-name="Grupo 1208656" transform="translate(41.987 37.505)" opacity="0.46">
+                  <g id="Grupo_1208655" data-name="Grupo 1208655">
+                    <g id="Grupo_1208654" data-name="Grupo 1208654" clip-path="url(#clip-path-3)">
+                      <g id="Grupo_1208653" data-name="Grupo 1208653" transform="translate(0 0)">
+                        <g id="Grupo_1208652" data-name="Grupo 1208652" clip-path="url(#clip-path-4)">
+                          <rect id="Rectángulo_458215" data-name="Rectángulo 458215" width="148.96" height="101.335" transform="translate(-1.375 -1.136)" fill="url(#linear-gradient)"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208660" data-name="Grupo 1208660" transform="translate(42.127 27.539)">
+              <g id="Grupo_1208659" data-name="Grupo 1208659" clip-path="url(#clip-path-5)">
+                <rect id="Rectángulo_458218" data-name="Rectángulo 458218" width="46.503" height="48.815" transform="translate(-14.101 21.317) rotate(-56.814)" fill="url(#linear-gradient-2)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208662" data-name="Grupo 1208662" transform="translate(159.191 36.003)">
+              <g id="Grupo_1208661" data-name="Grupo 1208661" clip-path="url(#clip-path-6)">
+                <rect id="Rectángulo_458219" data-name="Rectángulo 458219" width="44.758" height="44.775" transform="translate(-4.877 0.593) rotate(-6.979)" fill="#f4dd7d"/>
+              </g>
+            </g>
+            <g id="Grupo_1208664" data-name="Grupo 1208664" transform="translate(19.763 81.193)">
+              <g id="Grupo_1208663" data-name="Grupo 1208663" clip-path="url(#clip-path-7)">
+                <rect id="Rectángulo_458220" data-name="Rectángulo 458220" width="29.92" height="29.869" transform="translate(-0.04)" fill="#f4dd7d"/>
+              </g>
+            </g>
+            <g id="Grupo_1208666" data-name="Grupo 1208666" transform="translate(38.803 110.675)">
+              <g id="Grupo_1208665" data-name="Grupo 1208665" clip-path="url(#clip-path-8)">
+                <rect id="Rectángulo_458221" data-name="Rectángulo 458221" width="13.227" height="13.205" transform="translate(-0.018 0)" fill="url(#linear-gradient-3)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208668" data-name="Grupo 1208668" transform="translate(175.352 59.274)">
+              <g id="Grupo_1208667" data-name="Grupo 1208667" clip-path="url(#clip-path-9)">
+                <rect id="Rectángulo_458222" data-name="Rectángulo 458222" width="20.431" height="9.102" transform="translate(0 0)" fill="url(#linear-gradient-4)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208676" data-name="Grupo 1208676">
+              <g id="Grupo_1208675" data-name="Grupo 1208675" clip-path="url(#clip-path)">
+                <g id="Grupo_1208671" data-name="Grupo 1208671" transform="translate(177.383 61.699)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208670" data-name="Grupo 1208670">
+                    <g id="Grupo_1208669" data-name="Grupo 1208669" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458223" data-name="Rectángulo 458223" width="16.912" height="0.704" transform="translate(0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208674" data-name="Grupo 1208674" transform="translate(177.383 63.551)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208673" data-name="Grupo 1208673">
+                    <g id="Grupo_1208672" data-name="Grupo 1208672" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458225" data-name="Rectángulo 458225" width="16.912" height="0.704" transform="translate(0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208678" data-name="Grupo 1208678" transform="translate(22.742 56.527)">
+              <g id="Grupo_1208677" data-name="Grupo 1208677" clip-path="url(#clip-path-13)">
+                <rect id="Rectángulo_458228" data-name="Rectángulo 458228" width="20.431" height="9.102" fill="url(#linear-gradient-5)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208686" data-name="Grupo 1208686">
+              <g id="Grupo_1208685" data-name="Grupo 1208685" clip-path="url(#clip-path)">
+                <g id="Grupo_1208681" data-name="Grupo 1208681" transform="translate(24.23 58.951)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208680" data-name="Grupo 1208680">
+                    <g id="Grupo_1208679" data-name="Grupo 1208679" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458229" data-name="Rectángulo 458229" width="16.912" height="0.704" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208684" data-name="Grupo 1208684" transform="translate(24.23 60.803)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208683" data-name="Grupo 1208683">
+                    <g id="Grupo_1208682" data-name="Grupo 1208682" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458231" data-name="Rectángulo 458231" width="16.912" height="0.704" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208688" data-name="Grupo 1208688" transform="translate(124.93 13.284)">
+              <g id="Grupo_1208687" data-name="Grupo 1208687" clip-path="url(#clip-path-17)">
+                <rect id="Rectángulo_458234" data-name="Rectángulo 458234" width="20.431" height="9.102" transform="translate(0 0)" fill="url(#linear-gradient-6)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208696" data-name="Grupo 1208696">
+              <g id="Grupo_1208695" data-name="Grupo 1208695" clip-path="url(#clip-path)">
+                <g id="Grupo_1208691" data-name="Grupo 1208691" transform="translate(126.419 15.709)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208690" data-name="Grupo 1208690">
+                    <g id="Grupo_1208689" data-name="Grupo 1208689" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458235" data-name="Rectángulo 458235" width="16.912" height="0.704" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208694" data-name="Grupo 1208694" transform="translate(126.419 17.561)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208693" data-name="Grupo 1208693">
+                    <g id="Grupo_1208692" data-name="Grupo 1208692" clip-path="url(#clip-path-11)">
+                      <rect id="Rectángulo_458237" data-name="Rectángulo 458237" width="16.912" height="0.704" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <path id="Trazado_1285143" data-name="Trazado 1285143" d="M1028.225,622.576a3.026,3.026,0,1,1,2.25,3.641,3.026,3.026,0,0,1-2.25-3.641" transform="translate(-877.377 -529.292)" fill="#ff668e"/>
+                <path id="Trazado_1285144" data-name="Trazado 1285144" d="M1039.148,632.877a1.653,1.653,0,1,1,1.653-1.653,1.655,1.655,0,0,1-1.653,1.653m0-2.976a1.323,1.323,0,1,0,1.323,1.323,1.324,1.324,0,0,0-1.323-1.323" transform="translate(-885.358 -537.252)" fill="#fff"/>
+                <path id="Trazado_1285145" data-name="Trazado 1285145" d="M1045.406,626.295a.577.577,0,0,1-.577-.577v-1.828a.577.577,0,1,1,1.155,0v1.828a.578.578,0,0,1-.577.577" transform="translate(-891.617 -531.91)" fill="#ff668e"/>
+                <path id="Trazado_1285146" data-name="Trazado 1285146" d="M1047.806,627.189a.165.165,0,0,1-.165-.165v-1.691a.165.165,0,1,1,.33,0v1.691a.165.165,0,0,1-.165.165" transform="translate(-894.016 -533.494)" fill="#fff"/>
+              </g>
+            </g>
+            <g id="Grupo_1208698" data-name="Grupo 1208698" transform="translate(68.84 90.94)">
+              <g id="Grupo_1208697" data-name="Grupo 1208697" clip-path="url(#clip-path-21)">
+                <rect id="Rectángulo_458240" data-name="Rectángulo 458240" width="6.053" height="6.053" transform="translate(0)" fill="url(#linear-gradient-7)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208700" data-name="Grupo 1208700">
+              <g id="Grupo_1208699" data-name="Grupo 1208699" clip-path="url(#clip-path)">
+                <path id="Trazado_1285148" data-name="Trazado 1285148" d="M481.791,628.872a.863.863,0,0,1,.075-.513,1.234,1.234,0,0,1,.211-.347,3.979,3.979,0,0,1,.384-.373,1.818,1.818,0,0,0,.361-.391.629.629,0,0,0,.083-.318.741.741,0,0,0-.243-.548.825.825,0,0,0-.6-.236.8.8,0,0,0-.57.214.948.948,0,0,0-.247.432.279.279,0,1,1-.535-.155,1.279,1.279,0,0,1,.374-.606,1.411,1.411,0,0,1,.969-.324,1.451,1.451,0,0,1,1.018.347,1.1,1.1,0,0,1,.38.84,1.064,1.064,0,0,1-.134.526,2.49,2.49,0,0,1-.522.585,2.646,2.646,0,0,0-.342.342.764.764,0,0,0-.119.252,1.238,1.238,0,0,0-.032.206.279.279,0,0,1-.277.257s-.207-.031-.238-.191m-.044.985V629.8a.278.278,0,0,1,.278-.278h.052a.278.278,0,0,1,.278.278v.053a.278.278,0,0,1-.278.278h-.052a.278.278,0,0,1-.278-.278" transform="translate(-410.211 -533.955)" fill="#fff"/>
+              </g>
+            </g>
+            <g id="Grupo_1208702" data-name="Grupo 1208702" transform="translate(59.432 49.164)">
+              <g id="Grupo_1208701" data-name="Grupo 1208701" clip-path="url(#clip-path-23)">
+                <rect id="Rectángulo_458242" data-name="Rectángulo 458242" width="101.67" height="119.025" transform="translate(-24.713 42.804) rotate(-60)" fill="url(#linear-gradient-8)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208704" data-name="Grupo 1208704" transform="translate(96.041 114.438)">
+              <g id="Grupo_1208703" data-name="Grupo 1208703" clip-path="url(#clip-path-24)">
+                <rect id="Rectángulo_458243" data-name="Rectángulo 458243" width="34.252" height="15.351" transform="translate(0)" fill="url(#linear-gradient-9)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208706" data-name="Grupo 1208706" transform="translate(88.693 129.789)">
+              <g id="Grupo_1208705" data-name="Grupo 1208705" clip-path="url(#clip-path-25)">
+                <rect id="Rectángulo_458244" data-name="Rectángulo 458244" width="48.947" height="3.707" transform="translate(0)" fill="url(#linear-gradient-10)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208708" data-name="Grupo 1208708" transform="translate(59.432 104.333)">
+              <g id="Grupo_1208707" data-name="Grupo 1208707" clip-path="url(#clip-path-26)">
+                <rect id="Rectángulo_458245" data-name="Rectángulo 458245" width="105.978" height="13.433" fill="url(#linear-gradient-11)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208710" data-name="Grupo 1208710" transform="translate(60.923 49.164)">
+              <g id="Grupo_1208709" data-name="Grupo 1208709" clip-path="url(#clip-path-27)">
+                <rect id="Rectángulo_458246" data-name="Rectángulo 458246" width="104.488" height="55.998" transform="translate(0 0)" fill="url(#linear-gradient-12)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208712" data-name="Grupo 1208712" transform="translate(60.923 105.162)">
+              <g id="Grupo_1208711" data-name="Grupo 1208711" clip-path="url(#clip-path-28)">
+                <rect id="Rectángulo_458247" data-name="Rectángulo 458247" width="104.488" height="11.313" fill="url(#linear-gradient-13)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208719" data-name="Grupo 1208719">
+              <g id="Grupo_1208718" data-name="Grupo 1208718" clip-path="url(#clip-path)">
+                <path id="Trazado_1285155" data-name="Trazado 1285155" d="M763.412,344.937a1.272,1.272,0,1,1-1.272,1.272,1.272,1.272,0,0,1,1.272-1.272" transform="translate(-650.381 -294.356)" fill="#313a60"/>
+                <g id="Grupo_1208717" data-name="Grupo 1208717" transform="translate(112.401 51.121)" opacity="0.41" style="isolation: isolate">
+                  <g id="Grupo_1208716" data-name="Grupo 1208716">
+                    <g id="Grupo_1208715" data-name="Grupo 1208715" clip-path="url(#clip-path-30)">
+                      <g id="Grupo_1208714" data-name="Grupo 1208714">
+                        <g id="Grupo_1208713" data-name="Grupo 1208713" clip-path="url(#clip-path-31)">
+                          <rect id="Rectángulo_458248" data-name="Rectángulo 458248" width="1.839" height="1.839" fill="url(#linear-gradient-14)"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208721" data-name="Grupo 1208721" transform="translate(65.532 54.995)">
+              <g id="Grupo_1208720" data-name="Grupo 1208720" clip-path="url(#clip-path-32)">
+                <rect id="Rectángulo_458251" data-name="Rectángulo 458251" width="94.998" height="44.437" fill="url(#linear-gradient-15)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208725" data-name="Grupo 1208725">
+              <g id="Grupo_1208724" data-name="Grupo 1208724" clip-path="url(#clip-path-33)">
+                <g id="Grupo_1208723" data-name="Grupo 1208723" transform="translate(0.135 0.135)">
+                  <g id="Grupo_1208722" data-name="Grupo 1208722" clip-path="url(#clip-path-34)">
+                    <image id="Rectángulo_458252" data-name="Rectángulo 458252" width="95.169" height="44.578" transform="translate(65.266 54.856)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAokAAAEwCAYAAADb+usBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAVTSURBVHhe7dbBDYBADMCwwv47lw9CJ7KC/ckKuXZ3AADgdL8FAICPSQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIAECYRAIAwiQAAhEkEACBMIgAAYRIBAAiTCABAmEQAAMIkAgAQJhEAgDCJAACESQQAIEwiAABhEgEACJMIAECYRAAAwiQCABAmEQCAMIkAAIRJBAAgTCIAAGESAQAIkwgAQJhEAADCJAIA8DPzANKKBV39AUhFAAAAAElFTkSuQmCC"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208750" data-name="Grupo 1208750">
+              <g id="Grupo_1208749" data-name="Grupo 1208749" clip-path="url(#clip-path)">
+                <g id="Grupo_1208730" data-name="Grupo 1208730" transform="translate(65.532 54.995)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208729" data-name="Grupo 1208729">
+                    <g id="Grupo_1208728" data-name="Grupo 1208728" clip-path="url(#clip-path-36)">
+                      <g id="Grupo_1208727" data-name="Grupo 1208727">
+                        <g id="Grupo_1208726" data-name="Grupo 1208726" clip-path="url(#clip-path-37)">
+                          <rect id="Rectángulo_458253" data-name="Rectángulo 458253" width="94.998" height="44.437" transform="translate(0)" fill="url(#linear-gradient-16)"/>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208733" data-name="Grupo 1208733" transform="translate(65.532 54.851)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208732" data-name="Grupo 1208732">
+                    <g id="Grupo_1208731" data-name="Grupo 1208731" clip-path="url(#clip-path-38)">
+                      <rect id="Rectángulo_458255" data-name="Rectángulo 458255" width="94.835" height="5.011" transform="translate(0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208736" data-name="Grupo 1208736" transform="translate(111.906 64.934)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208735" data-name="Grupo 1208735">
+                    <g id="Grupo_1208734" data-name="Grupo 1208734" clip-path="url(#clip-path-39)">
+                      <rect id="Rectángulo_458257" data-name="Rectángulo 458257" width="40.122" height="15.581" transform="translate(0 0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208739" data-name="Grupo 1208739" transform="translate(71.521 64.934)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208738" data-name="Grupo 1208738">
+                    <g id="Grupo_1208737" data-name="Grupo 1208737" clip-path="url(#clip-path-40)">
+                      <rect id="Rectángulo_458259" data-name="Rectángulo 458259" width="32.834" height="15.581" transform="translate(0 0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208742" data-name="Grupo 1208742" transform="translate(71.521 97.371)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208741" data-name="Grupo 1208741">
+                    <g id="Grupo_1208740" data-name="Grupo 1208740" clip-path="url(#clip-path-41)">
+                      <rect id="Rectángulo_458261" data-name="Rectángulo 458261" width="80.294" height="2.06" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208745" data-name="Grupo 1208745" transform="translate(71.521 83.623)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208744" data-name="Grupo 1208744">
+                    <g id="Grupo_1208743" data-name="Grupo 1208743" clip-path="url(#clip-path-42)">
+                      <rect id="Rectángulo_458263" data-name="Rectángulo 458263" width="80.507" height="2.796" transform="translate(0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Grupo_1208748" data-name="Grupo 1208748" transform="translate(71.521 88.702)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208747" data-name="Grupo 1208747">
+                    <g id="Grupo_1208746" data-name="Grupo 1208746" clip-path="url(#clip-path-42)">
+                      <rect id="Rectángulo_458265" data-name="Rectángulo 458265" width="80.507" height="2.796" transform="translate(0 0)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208752" data-name="Grupo 1208752" transform="translate(83.631 44.298)">
+              <g id="Grupo_1208751" data-name="Grupo 1208751" clip-path="url(#clip-path-44)">
+                <rect id="Rectángulo_458268" data-name="Rectángulo 458268" width="61.181" height="49.983" transform="translate(-0.901 0)" fill="url(#linear-gradient-17)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208754" data-name="Grupo 1208754">
+              <g id="Grupo_1208753" data-name="Grupo 1208753" clip-path="url(#clip-path)">
+                <path id="Trazado_1285162" data-name="Trazado 1285162" d="M666.326,390.063H627.534a2.227,2.227,0,0,1-1.929-3.34l.284-.493h0l18.718-32.423a2.681,2.681,0,0,1,4.642,0l7.791,13.493h0l11.213,19.422a2.227,2.227,0,0,1-1.929,3.34" transform="translate(-533.61 -300.782)" fill="#ffe6bb"/>
+              </g>
+            </g>
+            <g id="Grupo_1208756" data-name="Grupo 1208756" transform="translate(110.488 61.04)">
+              <g id="Grupo_1208755" data-name="Grupo 1208755" clip-path="url(#clip-path-46)">
+                <rect id="Rectángulo_458270" data-name="Rectángulo 458270" width="5.845" height="16.499" transform="translate(-0.091 0)" fill="url(#linear-gradient-18)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208758" data-name="Grupo 1208758" transform="translate(110.317 80.348)">
+              <g id="Grupo_1208757" data-name="Grupo 1208757" clip-path="url(#clip-path-47)">
+                <rect id="Rectángulo_458271" data-name="Rectángulo 458271" width="6.007" height="6.007" transform="translate(0)" fill="url(#linear-gradient-19)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208760" data-name="Grupo 1208760" transform="translate(123.661 62.491)">
+              <g id="Grupo_1208759" data-name="Grupo 1208759" clip-path="url(#clip-path-48)">
+                <rect id="Rectángulo_458272" data-name="Rectángulo 458272" width="6.887" height="1.399" transform="translate(-0.235 0)" fill="url(#linear-gradient-20)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208762" data-name="Grupo 1208762" transform="translate(149.732 25.569)">
+              <g id="Grupo_1208761" data-name="Grupo 1208761" clip-path="url(#clip-path-49)">
+                <rect id="Rectángulo_458273" data-name="Rectángulo 458273" width="3.322" height="5.369" transform="translate(-0.689 0.096) rotate(-7.909)" fill="url(#linear-gradient-21)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208764" data-name="Grupo 1208764" transform="translate(139.901 62.141)">
+              <g id="Grupo_1208763" data-name="Grupo 1208763" clip-path="url(#clip-path-50)">
+                <rect id="Rectángulo_458274" data-name="Rectángulo 458274" width="7.784" height="1.75" transform="translate(-0.235 0)" fill="url(#linear-gradient-22)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208766" data-name="Grupo 1208766">
+              <g id="Grupo_1208765" data-name="Grupo 1208765" clip-path="url(#clip-path)">
+                <path id="Trazado_1285168" data-name="Trazado 1285168" d="M961.953,400.7a25.121,25.121,0,0,1,2.519,3.382,15.2,15.2,0,0,1-4.992.351l-1.406-2.458Z" transform="translate(-817.584 -341.944)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208768" data-name="Grupo 1208768" transform="translate(138.019 27.672)">
+              <g id="Grupo_1208767" data-name="Grupo 1208767" clip-path="url(#clip-path-52)">
+                <rect id="Rectángulo_458276" data-name="Rectángulo 458276" width="13.189" height="16.446" transform="translate(0 0)" fill="url(#linear-gradient-23)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208770" data-name="Grupo 1208770">
+              <g id="Grupo_1208769" data-name="Grupo 1208769" clip-path="url(#clip-path)">
+                <path id="Trazado_1285170" data-name="Trazado 1285170" d="M856.913,372.557l5.43-9.211,3.393,2.278s-2.777,5.07-4.166,7.2a32.263,32.263,0,0,1-4.657-.266" transform="translate(-731.256 -310.065)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208772" data-name="Grupo 1208772" transform="translate(130.418 40.746)">
+              <g id="Grupo_1208771" data-name="Grupo 1208771" clip-path="url(#clip-path-54)">
+                <rect id="Rectángulo_458278" data-name="Rectángulo 458278" width="20.724" height="20.679" transform="translate(-1.271)" fill="url(#linear-gradient-24)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208774" data-name="Grupo 1208774" transform="translate(127.693 41.497)">
+              <g id="Grupo_1208773" data-name="Grupo 1208773" clip-path="url(#clip-path-55)">
+                <rect id="Rectángulo_458279" data-name="Rectángulo 458279" width="34.652" height="34.652" transform="translate(-9.268 9.268) rotate(-45)" fill="url(#linear-gradient-25)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208776" data-name="Grupo 1208776" transform="translate(142.047 27.334)">
+              <g id="Grupo_1208775" data-name="Grupo 1208775" clip-path="url(#clip-path-56)">
+                <rect id="Rectángulo_458280" data-name="Rectángulo 458280" width="18.202" height="17.996" transform="translate(0 0)" fill="url(#linear-gradient-26)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208778" data-name="Grupo 1208778" transform="translate(132.857 41.199)">
+              <g id="Grupo_1208777" data-name="Grupo 1208777" clip-path="url(#clip-path-57)">
+                <rect id="Rectángulo_458281" data-name="Rectángulo 458281" width="11.529" height="1.172" fill="url(#linear-gradient-27)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208780" data-name="Grupo 1208780" transform="translate(127.693 34.426)">
+              <g id="Grupo_1208779" data-name="Grupo 1208779" clip-path="url(#clip-path-58)">
+                <rect id="Rectángulo_458282" data-name="Rectángulo 458282" width="11.028" height="7.945" transform="translate(-0.039 0)" fill="url(#linear-gradient-28)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208782" data-name="Grupo 1208782">
+              <g id="Grupo_1208781" data-name="Grupo 1208781" clip-path="url(#clip-path)">
+                <path id="Trazado_1285176" data-name="Trazado 1285176" d="M951.945,270.5h-1.634s-3.462-1.931-4.986,1.046H951.7Z" transform="translate(-806.704 -230.311)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208784" data-name="Grupo 1208784" transform="translate(143.787 28.655)">
+              <g id="Grupo_1208783" data-name="Grupo 1208783" clip-path="url(#clip-path-60)">
+                <rect id="Rectángulo_458284" data-name="Rectángulo 458284" width="13.526" height="16.529" transform="translate(0)" fill="url(#linear-gradient-29)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208786" data-name="Grupo 1208786">
+              <g id="Grupo_1208785" data-name="Grupo 1208785" clip-path="url(#clip-path)">
+                <path id="Trazado_1285178" data-name="Trazado 1285178" d="M1019.211,140.464a8.685,8.685,0,0,0,.325,4.345.558.558,0,0,0,.535.325,3.931,3.931,0,0,0,2.605-1.093c1.177-1.224.077-4.381.077-4.381l-2.755-.332Z" transform="translate(-869.635 -118.897)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208788" data-name="Grupo 1208788" transform="translate(149.241 18.265)">
+              <g id="Grupo_1208787" data-name="Grupo 1208787" clip-path="url(#clip-path-62)">
+                <rect id="Rectángulo_458286" data-name="Rectángulo 458286" width="12.047" height="14.607" transform="translate(0 0)" fill="url(#linear-gradient-30)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208790" data-name="Grupo 1208790" transform="translate(61.995 81.063)">
+              <g id="Grupo_1208789" data-name="Grupo 1208789" clip-path="url(#clip-path-63)">
+                <rect id="Rectángulo_458287" data-name="Rectángulo 458287" width="4.959" height="5.209" transform="translate(-1.585 0.757) rotate(-25.513)" fill="url(#linear-gradient-31)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208792" data-name="Grupo 1208792" transform="translate(50.7 76.844)">
+              <g id="Grupo_1208791" data-name="Grupo 1208791" clip-path="url(#clip-path-64)">
+                <rect id="Rectángulo_458288" data-name="Rectángulo 458288" width="12.809" height="21.251" transform="translate(0 0)" fill="url(#linear-gradient-32)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208794" data-name="Grupo 1208794" transform="translate(43.233 130.023)">
+              <g id="Grupo_1208793" data-name="Grupo 1208793" clip-path="url(#clip-path-65)">
+                <rect id="Rectángulo_458289" data-name="Rectángulo 458289" width="7.93" height="3.51" transform="translate(-0.023 0) rotate(-0.235)" fill="url(#linear-gradient-33)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208796" data-name="Grupo 1208796" transform="translate(60.842 130.023)">
+              <g id="Grupo_1208795" data-name="Grupo 1208795" clip-path="url(#clip-path-66)">
+                <rect id="Rectángulo_458290" data-name="Rectángulo 458290" width="7.93" height="3.51" transform="translate(-0.023 0) rotate(-0.235)" fill="url(#linear-gradient-34)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208798" data-name="Grupo 1208798" transform="translate(41.595 88.663)">
+              <g id="Grupo_1208797" data-name="Grupo 1208797" clip-path="url(#clip-path-67)">
+                <rect id="Rectángulo_458291" data-name="Rectángulo 458291" width="27.661" height="41.936" transform="translate(-0.201 0)" fill="url(#linear-gradient-35)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208800" data-name="Grupo 1208800" transform="translate(42 125.378)">
+              <g id="Grupo_1208799" data-name="Grupo 1208799" clip-path="url(#clip-path-68)">
+                <rect id="Rectángulo_458292" data-name="Rectángulo 458292" width="8.256" height="1.346" transform="translate(-0.04 0.005) rotate(-7.117)" fill="url(#linear-gradient-36)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208802" data-name="Grupo 1208802" transform="translate(58.398 125.378)">
+              <g id="Grupo_1208801" data-name="Grupo 1208801" clip-path="url(#clip-path-69)">
+                <rect id="Rectángulo_458293" data-name="Rectángulo 458293" width="8.256" height="1.346" transform="matrix(0.992, -0.124, 0.124, 0.992, -0.04, 0.005)" fill="url(#linear-gradient-37)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208804" data-name="Grupo 1208804" transform="translate(46.508 74.475)">
+              <g id="Grupo_1208803" data-name="Grupo 1208803" clip-path="url(#clip-path-70)">
+                <rect id="Rectángulo_458294" data-name="Rectángulo 458294" width="4.64" height="5.514" transform="translate(0)" fill="url(#linear-gradient-38)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208806" data-name="Grupo 1208806" transform="translate(43.088 76.449)">
+              <g id="Grupo_1208805" data-name="Grupo 1208805" clip-path="url(#clip-path-71)">
+                <rect id="Rectángulo_458295" data-name="Rectángulo 458295" width="18.575" height="19.416" transform="matrix(0.866, -0.5, 0.5, 0.866, -6.519, 3.764)" fill="url(#linear-gradient-39)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208808" data-name="Grupo 1208808">
+              <g id="Grupo_1208807" data-name="Grupo 1208807" clip-path="url(#clip-path)">
+                <path id="Trazado_1285189" data-name="Trazado 1285189" d="M313.273,490.4a.234.234,0,0,1-.24-.031c-.1-.121-.786-1.418-.411-1.536a.71.71,0,0,1,.433-.013.105.105,0,0,0,.03,0l.213,1.577a.106.106,0,0,0-.025,0" transform="translate(-266.684 -417.12)" fill="#fdb3a6"/>
+                <path id="Trazado_1285190" data-name="Trazado 1285190" d="M320.587,478.068c1.636.1,3.948-1.773,3.953-1.777h0a24.783,24.783,0,0,1,.295,2.639,1.9,1.9,0,0,1-1.65.851,9.159,9.159,0,0,1-2.411-.145c-.35-.073-.187-1.567-.187-1.567" transform="translate(-273.544 -406.448)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208810" data-name="Grupo 1208810" transform="translate(45.087 67.87)">
+              <g id="Grupo_1208809" data-name="Grupo 1208809" clip-path="url(#clip-path-73)">
+                <rect id="Rectángulo_458297" data-name="Rectángulo 458297" width="7.331" height="8.684" transform="translate(-0.797 0.078) rotate(-5.635)" fill="url(#linear-gradient-40)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208812" data-name="Grupo 1208812" transform="translate(45.554 80.963)">
+              <g id="Grupo_1208811" data-name="Grupo 1208811" clip-path="url(#clip-path-74)">
+                <rect id="Rectángulo_458298" data-name="Rectángulo 458298" width="19.448" height="22.236" transform="matrix(0.359, -0.934, 0.934, 0.359, -4.735, 11.945)" fill="url(#linear-gradient-41)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208814" data-name="Grupo 1208814" transform="translate(59.057 63.809)">
+              <g id="Grupo_1208813" data-name="Grupo 1208813" clip-path="url(#clip-path-75)">
+                <rect id="Rectángulo_458299" data-name="Rectángulo 458299" width="31.85" height="32.708" transform="translate(-9.603 21.122) rotate(-68.991)" fill="url(#linear-gradient-42)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208816" data-name="Grupo 1208816" transform="translate(60.048 64.707)">
+              <g id="Grupo_1208815" data-name="Grupo 1208815" clip-path="url(#clip-path-76)">
+                <rect id="Rectángulo_458300" data-name="Rectángulo 458300" width="30.194" height="30.333" transform="matrix(0.359, -0.934, 0.934, 0.359, -9.163, 19.184)" fill="url(#linear-gradient-43)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208821" data-name="Grupo 1208821">
+              <g id="Grupo_1208820" data-name="Grupo 1208820" clip-path="url(#clip-path)">
+                <g id="Grupo_1208819" data-name="Grupo 1208819" transform="translate(63.792 67.379)" opacity="0.43" style="isolation: isolate">
+                  <g id="Grupo_1208818" data-name="Grupo 1208818">
+                    <g id="Grupo_1208817" data-name="Grupo 1208817" clip-path="url(#clip-path-78)">
+                      <path id="Trazado_1285195" data-name="Trazado 1285195" d="M435.5,465.4a.73.73,0,0,1-.42-.943,7.748,7.748,0,0,1,10-4.451.73.73,0,1,1-.523,1.363,6.286,6.286,0,0,0-8.113,3.611.73.73,0,0,1-.943.42" transform="translate(-435.03 -459.493)" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="Grupo_1208823" data-name="Grupo 1208823" transform="translate(43.595 89.692)">
+              <g id="Grupo_1208822" data-name="Grupo 1208822" clip-path="url(#clip-path-79)">
+                <rect id="Rectángulo_458303" data-name="Rectángulo 458303" width="6.739" height="7.286" transform="matrix(0.531, -0.847, 0.847, 0.531, -1.9, 3.031)" fill="url(#linear-gradient-44)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208825" data-name="Grupo 1208825" transform="translate(36.186 77.122)">
+              <g id="Grupo_1208824" data-name="Grupo 1208824" clip-path="url(#clip-path-80)">
+                <rect id="Rectángulo_458304" data-name="Rectángulo 458304" width="19.349" height="17.284" transform="translate(-7.43 12.172) rotate(-60)" fill="url(#linear-gradient-45)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208827" data-name="Grupo 1208827" transform="translate(45.423 76.073)">
+              <g id="Grupo_1208826" data-name="Grupo 1208826" clip-path="url(#clip-path-81)">
+                <rect id="Rectángulo_458305" data-name="Rectángulo 458305" width="6.17" height="4.178" fill="url(#linear-gradient-46)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208829" data-name="Grupo 1208829" transform="translate(27.585 133.496)">
+              <g id="Grupo_1208828" data-name="Grupo 1208828" clip-path="url(#clip-path-82)">
+                <rect id="Rectángulo_458306" data-name="Rectángulo 458306" width="166.594" height="4.493" transform="translate(0)" fill="url(#linear-gradient-47)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208831" data-name="Grupo 1208831" transform="translate(164.643 71.902)">
+              <g id="Grupo_1208830" data-name="Grupo 1208830" clip-path="url(#clip-path-83)">
+                <path id="Trazado_1285200" data-name="Trazado 1285200" d="M1104.956,481.068l4.081-5.98,6.91,3.548-4.081,5.98Z" transform="translate(-1107.57 -477.323)" fill="url(#linear-gradient-48)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208833" data-name="Grupo 1208833">
+              <g id="Grupo_1208832" data-name="Grupo 1208832" clip-path="url(#clip-path)">
+                <path id="Trazado_1285202" data-name="Trazado 1285202" d="M1124.336,457.575a10.2,10.2,0,0,0-1.138,4.989.656.656,0,0,0,.487.55,4.617,4.617,0,0,0,3.3-.325c1.744-.967,1.6-4.891,1.6-4.891l-2.977-1.325Z" transform="translate(-958.459 -389.622)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208835" data-name="Grupo 1208835" transform="translate(149.764 131.868)">
+              <g id="Grupo_1208834" data-name="Grupo 1208834" clip-path="url(#clip-path-85)">
+                <rect id="Rectángulo_458308" data-name="Rectángulo 458308" width="6.844" height="1.579" transform="translate(-0.074)" fill="url(#linear-gradient-49)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208837" data-name="Grupo 1208837" transform="translate(165.904 131.763)">
+              <g id="Grupo_1208836" data-name="Grupo 1208836" clip-path="url(#clip-path-86)">
+                <rect id="Rectángulo_458309" data-name="Rectángulo 458309" width="5.921" height="1.733" transform="translate(-0.038)" fill="url(#linear-gradient-50)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208839" data-name="Grupo 1208839">
+              <g id="Grupo_1208838" data-name="Grupo 1208838" clip-path="url(#clip-path)">
+                <path id="Trazado_1285205" data-name="Trazado 1285205" d="M1040.442,832.854s.819.62,3.965.105c.987-2.242,2.523-6.736,4.069-11.524h-5.348c-1.339,5.638-2.686,11.419-2.686,11.419" transform="translate(-887.873 -700.981)" fill="#fdb3a6"/>
+                <path id="Trazado_1285206" data-name="Trazado 1285206" d="M1144.191,821.435c.109,6.03.265,11.309.265,11.309a8.442,8.442,0,0,0,3.74.164q.413-6.346.675-11.473Z" transform="translate(-976.408 -700.981)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208841" data-name="Grupo 1208841" transform="translate(153.043 88.149)">
+              <g id="Grupo_1208840" data-name="Grupo 1208840" clip-path="url(#clip-path-88)">
+                <rect id="Rectángulo_458311" data-name="Rectángulo 458311" width="20.653" height="38.636" transform="translate(0 0)" fill="url(#linear-gradient-51)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208843" data-name="Grupo 1208843" transform="translate(159.047 74.891)">
+              <g id="Grupo_1208842" data-name="Grupo 1208842" clip-path="url(#clip-path-89)">
+                <rect id="Rectángulo_458312" data-name="Rectángulo 458312" width="13.566" height="17.625" transform="translate(0)" fill="url(#linear-gradient-52)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208845" data-name="Grupo 1208845" transform="translate(170.634 75.635)">
+              <g id="Grupo_1208844" data-name="Grupo 1208844" clip-path="url(#clip-path-90)">
+                <rect id="Rectángulo_458313" data-name="Rectángulo 458313" width="5.034" height="9.942" transform="translate(0)" fill="url(#linear-gradient-53)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208847" data-name="Grupo 1208847">
+              <g id="Grupo_1208846" data-name="Grupo 1208846" clip-path="url(#clip-path)">
+                <path id="Trazado_1285210" data-name="Trazado 1285210" d="M1115.364,588.02h2.306s1.5-.829,1.972-.638,2.377.765,2.252,1.53-1.422,2.295-1.578,2.167-2.646-1.129-2.646-1.129h-3.581Z" transform="translate(-950.72 -501.225)" fill="#fdb3a6"/>
+              </g>
+            </g>
+            <g id="Grupo_1208849" data-name="Grupo 1208849" transform="translate(154.071 75.202)">
+              <g id="Grupo_1208848" data-name="Grupo 1208848" clip-path="url(#clip-path-92)">
+                <rect id="Rectángulo_458315" data-name="Rectángulo 458315" width="11.521" height="15.724" transform="translate(-0.355 0)" fill="url(#linear-gradient-54)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208851" data-name="Grupo 1208851" transform="translate(165.522 65.68)">
+              <g id="Grupo_1208850" data-name="Grupo 1208850" clip-path="url(#clip-path-93)">
+                <rect id="Rectángulo_458316" data-name="Rectángulo 458316" width="6.043" height="7.428" transform="translate(-0.204 0)" fill="url(#linear-gradient-55)"/>
+              </g>
+            </g>
+            <g id="Grupo_1208853" data-name="Grupo 1208853">
+              <g id="Grupo_1208852" data-name="Grupo 1208852" clip-path="url(#clip-path)">
+                <path id="Trazado_1285213" data-name="Trazado 1285213" d="M1141.575,498.422c-.072-.2.487-3.373,0-3.944a14.64,14.64,0,0,0-1.14-1.159s-2.305.912-2.046,1.632a6.807,6.807,0,0,0,1.453,1.8l.23,1.668Z" transform="translate(-971.44 -420.979)" fill="#ffc3bb"/>
+              </g>
+            </g>
+            <g id="Grupo_1208855" data-name="Grupo 1208855" transform="translate(167.355 76.233)">
+              <g id="Grupo_1208854" data-name="Grupo 1208854" clip-path="url(#clip-path-95)">
+                <rect id="Rectángulo_458318" data-name="Rectángulo 458318" width="13.679" height="12.631" transform="translate(-5.35 8.296) rotate(-60)" fill="url(#linear-gradient-56)"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
