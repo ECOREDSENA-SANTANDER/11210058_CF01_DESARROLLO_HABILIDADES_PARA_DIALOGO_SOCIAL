@@ -7,13 +7,13 @@
         span 5
       h1 Del análisis a la concertación: formulación de propuestas
 
-    .row.mb-5
+    .row.mb-5(data-aos="fade-right")
       .col-lg-12
         img(src='@/assets/curso/tema5/1.png')
 
-    p.mb-5 Formular una propuesta de concertación implica transformar el análisis del conflicto y las capacidades desarrolladas para el diálogo en alternativas organizadas, viables y susceptibles de seguimiento. Este proceso requiere reconocer los intereses y necesidades de los actores, identificar puntos de encuentro y construir opciones que permitan avanzar desde las posiciones iniciales hacia compromisos concretos. La transformación constructiva del conflicto supone precisamente desarrollar capacidades para analizar sus componentes y generar alternativas frente a las diferencias (Cascón Soriano, 2001; Jares, 1999).
+    p.mb-5(data-aos="fade-left") Formular una propuesta de concertación implica transformar el análisis del conflicto y las capacidades desarrolladas para el diálogo en alternativas organizadas, viables y susceptibles de seguimiento. Este proceso requiere reconocer los intereses y necesidades de los actores, identificar puntos de encuentro y construir opciones que permitan avanzar desde las posiciones iniciales hacia compromisos concretos. La transformación constructiva del conflicto supone precisamente desarrollar capacidades para analizar sus componentes y generar alternativas frente a las diferencias (Cascón Soriano, 2001; Jares, 1999).
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/2.png')
       .col-lg-8
@@ -42,9 +42,9 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 El mapeo de actores permite reconocer quiénes intervienen directamente en una situación, quiénes resultan afectados, quiénes pueden contribuir a su transformación y quiénes cuentan con capacidad para tomar decisiones. Este análisis no debe limitarse a enumerar personas u organizaciones; requiere comprender sus intereses, necesidades, recursos, capacidades y posibles aportes al proceso de concertación. En el diálogo sociolaboral, esta lectura resulta especialmente relevante por la interacción entre empleadores, trabajadores, Estado y, según el contexto, comunidades y otros actores sociales (OIT, 2025).
     
-    p.mb-4 Reconocer los intereses que sustentan las posiciones permite ampliar las posibilidades de solución. Asimismo, identificar los recursos y capacidades disponibles facilita establecer qué puede aportar cada actor a la construcción del acuerdo. El mapeo se convierte así en una herramienta para pasar de la descripción del conflicto a la formulación de alternativas basadas en participación, corresponsabilidad y reconocimiento de intereses legítimos (Cascón Soriano, 2001; FIP y NIR, 2025).
+    p.mb-4(data-aos="fade-right") Reconocer los intereses que sustentan las posiciones permite ampliar las posibilidades de solución. Asimismo, identificar los recursos y capacidades disponibles facilita establecer qué puede aportar cada actor a la construcción del acuerdo. El mapeo se convierte así en una herramienta para pasar de la descripción del conflicto a la formulación de alternativas basadas en participación, corresponsabilidad y reconocimiento de intereses legítimos (Cascón Soriano, 2001; FIP y NIR, 2025).
 
-    p.mb-5 Además de reconocer los intereses, el análisis debe considerar la capacidad real de intervención de cada actor. Participar en una conversación no implica necesariamente contar con atribuciones para asumir compromisos institucionales, laborales o económicos. Por ello, resulta pertinente diferenciar entre los actores que presentan necesidades, quienes disponen de información, quienes pueden facilitar el diálogo y quienes tienen competencia para adoptar decisiones. Esta distinción contribuye a construir acuerdos acordes con las responsabilidades de sus participantes (International Labour Organization [ILO], 2013).
+    p.mb-5(data-aos="fade-left") Además de reconocer los intereses, el análisis debe considerar la capacidad real de intervención de cada actor. Participar en una conversación no implica necesariamente contar con atribuciones para asumir compromisos institucionales, laborales o económicos. Por ello, resulta pertinente diferenciar entre los actores que presentan necesidades, quienes disponen de información, quienes pueden facilitar el diálogo y quienes tienen competencia para adoptar decisiones. Esta distinción contribuye a construir acuerdos acordes con las responsabilidades de sus participantes (International Labour Organization [ILO], 2013).
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
@@ -88,25 +88,25 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Objetivos, actividades y compromisos
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-8
         p.mb-3 La formulación de una propuesta de concertación requiere traducir los intereses y alternativas identificados en objetivos y acciones concretas. Los objetivos expresan el cambio o resultado que las partes buscan alcanzar; las actividades determinan las acciones necesarias para lograrlo; y los compromisos precisan qué se hará, quién será responsable, en qué plazo y mediante qué evidencia podrá verificarse su cumplimiento. Esta concreción favorece que el diálogo se traduzca en acuerdos susceptibles de implementación y seguimiento (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
         p.mb-0 Un compromiso debe formularse de manera clara y verificable. Expresiones generales como “mejorar la comunicación” dificultan determinar posteriormente si se produjo un avance. En cambio, una formulación como “realizar una reunión mensual entre las partes, registrar los compromisos mediante acta y revisar su cumplimiento en la siguiente sesión” permite identificar responsables, periodicidad y evidencias. La construcción de acuerdos requiere, además, que las alternativas reconozcan los intereses y necesidades de los actores y favorezcan respuestas constructivas frente al conflicto (Cascón Soriano, 2001).
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/6.png')
       
-    p.mb-5 La diferencia entre objetivos, actividades y compromisos resulta fundamental para organizar una propuesta. El objetivo establece el resultado esperado; las actividades describen las acciones previstas para alcanzarlo; y los compromisos formalizan las responsabilidades asumidas por las partes. En consecuencia, una propuesta puede incluir diversas actividades relacionadas con un mismo objetivo, siempre que sea posible identificar quién las ejecutará y cómo se comprobará su realización. Esta organización contribuye a que la implementación de los acuerdos pueda revisarse de manera conjunta (ILO, 2015).
+    p.mb-5(data-aos="fade-right") La diferencia entre objetivos, actividades y compromisos resulta fundamental para organizar una propuesta. El objetivo establece el resultado esperado; las actividades describen las acciones previstas para alcanzarlo; y los compromisos formalizan las responsabilidades asumidas por las partes. En consecuencia, una propuesta puede incluir diversas actividades relacionadas con un mismo objetivo, siempre que sea posible identificar quién las ejecutará y cómo se comprobará su realización. Esta organización contribuye a que la implementación de los acuerdos pueda revisarse de manera conjunta (ILO, 2015).
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/7.png')
       .col-lg-8
         p.mb-4 La formulación de compromisos también debe considerar la capacidad efectiva de los responsables. Una acción puede ser deseable para los participantes y, sin embargo, requerir recursos, autorizaciones o condiciones que todavía no se encuentran disponibles. Por esta razón, precisar los responsables y las condiciones de cumplimiento permite distinguir entre un compromiso que puede ejecutarse y una alternativa que aún necesita revisión o concertación adicional.
         p.mb-0 Desde una perspectiva documental, la claridad de los compromisos facilita su interpretación posterior. Identificar las acciones acordadas, los responsables, los plazos y las evidencias evita que expresiones generales produzcan interpretaciones diferentes durante la implementación. Asimismo, favorece que el seguimiento se concentre en aspectos observables y no únicamente en la percepción de cumplimiento de las partes.
     
-    p.mb-4 Estas precisiones son coherentes con las orientaciones de la OIT sobre aplicación de acuerdos colectivos, que destacan la participación conjunta de representantes de trabajadores y empleadores en el seguimiento y la resolución de dificultades durante su implementación (ILO, 2015).
+    p.mb-4(data-aos="fade-right") Estas precisiones son coherentes con las orientaciones de la OIT sobre aplicación de acuerdos colectivos, que destacan la participación conjunta de representantes de trabajadores y empleadores en el seguimiento y la resolución de dificultades durante su implementación (ILO, 2015).
 
-    p.mb-5 La formulación de compromisos claros y verificables constituye un elemento fundamental en los procesos de concertación. Para conocer cómo una situación de inconformidad laboral puede abordarse mediante el reconocimiento de intereses y la construcción de acuerdos, explore el siguiente pódcast:
+    p.mb-5(data-aos="fade-left") La formulación de compromisos claros y verificables constituye un elemento fundamental en los procesos de concertación. Para conocer cómo una situación de inconformidad laboral puede abordarse mediante el reconocimiento de intereses y la construcción de acuerdos, explore el siguiente pódcast:
 
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-12
@@ -135,9 +135,9 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 Una alternativa construida mediante el diálogo debe ser analizada antes de convertirse en compromiso. Su viabilidad puede examinarse desde dimensiones normativas, técnicas, económicas, institucionales, temporales y sociales, considerando las competencias y capacidades reales de los actores. Una propuesta puede responder a una necesidad legítima y, al mismo tiempo, requerir ajustes cuando excede las atribuciones de quien debería ejecutarla o presenta restricciones que impiden su implementación.
 
-    p.mb-5 La corresponsabilidad implica distribuir compromisos de acuerdo con las capacidades, competencias y posibilidades de participación de los actores, evitando que la sostenibilidad del acuerdo dependa exclusivamente de una de las partes. Las experiencias de diálogo sociolaboral documentadas en el marco del Swedish Workplace Programme resaltan la cooperación, la confianza y la construcción de relaciones de valor como elementos relevantes para fortalecer el relacionamiento y la búsqueda conjunta de soluciones (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
+    p.mb-5(data-aos="fade-right") La corresponsabilidad implica distribuir compromisos de acuerdo con las capacidades, competencias y posibilidades de participación de los actores, evitando que la sostenibilidad del acuerdo dependa exclusivamente de una de las partes. Las experiencias de diálogo sociolaboral documentadas en el marco del Swedish Workplace Programme resaltan la cooperación, la confianza y la construcción de relaciones de valor como elementos relevantes para fortalecer el relacionamiento y la búsqueda conjunta de soluciones (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/10.png')
       .col-lg-8
@@ -148,7 +148,7 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Análisis y mitigación de riesgos en las propuestas
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-5.d-none.d-lg-block
         img(src='@/assets/curso/tema5/11.png')
       .col-lg-7
@@ -159,9 +159,9 @@
             p.mb-0 La evaluación de riesgos complementa el análisis de viabilidad, porque permite reconocer situaciones inciertas que podrían afectar el cumplimiento de los objetivos y compromisos. La norma ISO 31000:2018 plantea un enfoque de gestión del riesgo aplicable a diferentes organizaciones y contextos, basado en la identificación, el análisis, la evaluación y el tratamiento de los riesgos (International Organization for Standardization [ISO], 2018).
         p.mb-0 En una propuesta de concertación, el riesgo puede relacionarse con circunstancias que dificulten la ejecución de las acciones acordadas, como la insuficiencia de recursos, las limitaciones institucionales, los incumplimientos, las dificultades de coordinación o los cambios en las condiciones inicialmente previstas. Su identificación permite reconocer posibles consecuencias antes de que afecten el desarrollo del acuerdo.
 
-    p.mb-4 En este proceso, los criterios de valoración deben establecerse considerando el contexto y los objetivos de la propuesta. La probabilidad de que ocurra una situación y la gravedad de sus consecuencias pueden utilizarse para orientar el análisis, aunque su aplicación depende de la metodología adoptada y de la información disponible. De esta manera, la evaluación contribuye a priorizar los riesgos que podrían comprometer la ejecución de los acuerdos.
+    p.mb-4(data-aos="fade-right") En este proceso, los criterios de valoración deben establecerse considerando el contexto y los objetivos de la propuesta. La probabilidad de que ocurra una situación y la gravedad de sus consecuencias pueden utilizarse para orientar el análisis, aunque su aplicación depende de la metodología adoptada y de la información disponible. De esta manera, la evaluación contribuye a priorizar los riesgos que podrían comprometer la ejecución de los acuerdos.
 
-    p.mb-5 La gestión del riesgo requiere seguimiento, porque las condiciones que afectan una propuesta pueden cambiar durante su implementación.
+    p.mb-5(data-aos="fade-left") La gestión del riesgo requiere seguimiento, porque las condiciones que afectan una propuesta pueden cambiar durante su implementación.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
@@ -198,13 +198,13 @@
             .col-lg-8.text-start
               h4 Tratamiento de riesgos
               p.mb-0 El tratamiento comprende la definición de medidas para modificar o controlar los riesgos identificados. Estas pueden orientarse a fortalecer la coordinación, precisar responsabilidades, revisar recursos, establecer mecanismos de comunicación o definir acciones de contingencia, de acuerdo con las capacidades de los actores involucrados.
-        figcaption jsdlkjds
+        figcaption #[b Fuente:] Norma ISO 31000:2018. Gestión del riesgo - Directrices por International Organization for Standardization, 2018.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Seguimiento, indicadores y gobernanza
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-8
         p.mb-4 La concertación no termina con la formulación o firma de un acuerdo. Es necesario establecer mecanismos que permitan verificar su implementación, identificar dificultades y realizar ajustes cuando existan circunstancias justificadas. La gobernanza del acuerdo determina quién convoca, quién registra los avances, con qué periodicidad se realiza el seguimiento, qué evidencias se revisan y cómo se gestionan los incumplimientos o modificaciones, fortaleciendo la transparencia y la corresponsabilidad entre los actores (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
         .bg1.p-4
@@ -212,15 +212,14 @@
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/17.png')
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema5/18.png')
       .col-lg-8
         p.mb-3 La Organización Internacional del Trabajo destaca que la aplicación de los acuerdos requiere la participación de los representantes de las partes involucradas. En los procesos de negociación colectiva, el seguimiento conjunto facilita verificar lo acordado y abordar las dificultades que surjan durante su implementación. Aunque no todos los acuerdos de concertación tienen la naturaleza jurídica de una convención colectiva, este principio de cooperación ofrece una orientación útil para organizar su seguimiento (ILO, 2015).
         p.mb-0 Los mecanismos de seguimiento deben relacionarse con las características de los compromisos establecidos. Cuando se acuerdan actividades periódicas, es necesario identificar su frecuencia y las evidencias que permitan comprobar su realización. Cuando se establecen resultados esperados, resulta pertinente definir indicadores que permitan valorar los avances frente a las metas. Esta diferenciación contribuye a que el seguimiento no se limite a registrar reuniones, sino que también examine el cumplimiento de los resultados previstos.
 
-
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-8
         p.mb-3 La gobernanza de un acuerdo, por su parte, permite establecer las responsabilidades relacionadas con su implementación y revisión. Definir quién convoca a los participantes, quién consolida la información, cómo se registran las decisiones y qué mecanismos se utilizarán para resolver dificultades favorece la continuidad del diálogo y la transparencia en el manejo de los compromisos.
         p.mb-0 Por ello, la formalización de un acuerdo debe contemplar tanto las acciones que se ejecutarán como las condiciones necesarias para verificar su cumplimiento. Cuando surgen modificaciones justificadas, el seguimiento permite identificar los ajustes requeridos, comunicarlos a las partes y registrar las decisiones correspondientes. De esta manera, el acuerdo mantiene su carácter de instrumento de concertación durante la implementación, no solamente en el momento de su formulación.
@@ -232,7 +231,7 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Construcción de un pacto de convivencia y concertación
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-4(data-aos="fade-left")
       .col-lg-8
         p.mb-3 La construcción de un pacto de convivencia y concertación permite integrar los elementos necesarios para formular una propuesta frente a una situación sociolaboral. Su estructura comprende la identificación del problema, el reconocimiento de los actores y sus intereses, la definición de objetivos y compromisos, el análisis de viabilidad y la determinación de mecanismos de seguimiento.
         p.mb-3 Para estructurar el pacto, inicialmente se identifica el problema central y se reconocen los actores involucrados, sus intereses y las condiciones del contexto. Posteriormente, se establece el objetivo de concertación y se formulan compromisos verificables. Cada compromiso requiere una revisión básica de viabilidad normativa, técnica, económica, institucional, temporal y social, de manera que las acciones propuestas correspondan con las capacidades y competencias de los responsables.
@@ -280,7 +279,7 @@
                 td 9. Cierre y validación.
                 td Fecha, participantes, compromisos pendientes, mecanismo de formalización y procedimiento para realizar ajustes.
 
-    p.mb-5 La plantilla constituye una herramienta pedagógica y debe adaptarse a las características, competencias institucionales y marco normativo aplicable a cada situación sociolaboral.
+    p.mb-5(data-aos="fade-right") La plantilla constituye una herramienta pedagógica y debe adaptarse a las características, competencias institucionales y marco normativo aplicable a cada situación sociolaboral.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
@@ -298,9 +297,9 @@
             br 
             p.mb-0 Los principios de relacionamiento establecen las condiciones generales que orientan la participación de las partes. El respeto, la buena fe, la transparencia y las reglas de participación contribuyen a definir expectativas compartidas sobre la manera en que se desarrollará el diálogo. Estos principios deben guardar relación con las condiciones de confianza y cooperación necesarias para sostener los compromisos.
 
-    p.mb-5 Por su parte, el objetivo de concertación debe responder al problema identificado y expresar el resultado que se busca alcanzar. Los compromisos permiten precisar las acciones que corresponden a los diferentes actores, mientras que las acciones conjuntas hacen visibles las responsabilidades compartidas orientadas a atender intereses comunes. Esta diferenciación permite reconocer las obligaciones particulares y los esfuerzos de cooperación que integran una propuesta.
+    p.mb-5(data-aos="fade-left") Por su parte, el objetivo de concertación debe responder al problema identificado y expresar el resultado que se busca alcanzar. Los compromisos permiten precisar las acciones que corresponden a los diferentes actores, mientras que las acciones conjuntas hacen visibles las responsabilidades compartidas orientadas a atender intereses comunes. Esta diferenciación permite reconocer las obligaciones particulares y los esfuerzos de cooperación que integran una propuesta.
 
-    .row.justify-content-center.align-items-center.mb-0
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-8
         p.mb-3 El cierre y la validación permiten registrar las condiciones bajo las cuales se formalizan los acuerdos. En esta etapa se identifican los participantes, los compromisos pendientes, los mecanismos de formalización y los procedimientos previstos para realizar ajustes. Su importancia radica en mantener claridad respecto de las decisiones alcanzadas y facilitar su consulta durante la implementación.
         p.mb-0 En conjunto, estos elementos contribuyen a que el pacto funcione como un instrumento de organización de la concertación. La OIT destaca la importancia de los mecanismos de cooperación y de la participación de las partes para implementar acuerdos y abordar las dificultades relacionadas con su cumplimiento (ILO, 2015).

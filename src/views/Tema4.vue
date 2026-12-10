@@ -7,11 +7,11 @@
         span 4
       h1 Habilidades para conversar, negociar y gestionar tensiones
 
-    .row.mb-5
+    .row.mb-5(data-aos="fade-right")
       .col-lg-12
         img(src='@/assets/curso/tema4/1.png')
 
-    p.mb-0 La concertación depende tanto de la calidad de las alternativas como de la manera en que las personas interactúan durante el proceso. Una propuesta técnicamente viable puede encontrar dificultades si no existen condiciones de escucha, reconocimiento y comunicación respetuosa. El desarrollo de habilidades comunicativas y relacionales favorece el abordaje constructivo del conflicto (Cascón Soriano, 2001; Rosenberg, 2006) y contribuye a fortalecer relaciones basadas en la confianza, la cooperación y la generación de valor compartido (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
+    p.mb-0(data-aos="fade-left") La concertación depende tanto de la calidad de las alternativas como de la manera en que las personas interactúan durante el proceso. Una propuesta técnicamente viable puede encontrar dificultades si no existen condiciones de escucha, reconocimiento y comunicación respetuosa. El desarrollo de habilidades comunicativas y relacionales favorece el abordaje constructivo del conflicto (Cascón Soriano, 2001; Rosenberg, 2006) y contribuye a fortalecer relaciones basadas en la confianza, la cooperación y la generación de valor compartido (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
 
 
     separador
@@ -27,15 +27,15 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 La autorregulación permite reconocer las propias respuestas emocionales y elegir formas de actuación que favorezcan el propósito de la conversación. No significa ocultar o negar las emociones, sino identificarlas, comprender las necesidades asociadas y evitar respuestas impulsivas que puedan intensificar el conflicto. Este enfoque guarda relación con la propuesta de Rosenberg (2006), que vincula el reconocimiento de sentimientos y necesidades con formas de comunicación más conscientes y empáticas.
 
-    p.mb-4 Una secuencia práctica consiste en reconocer la emoción, identificar la necesidad asociada, realizar una pausa, revisar el objetivo de la conversación y elegir una respuesta proporcional. Estas acciones resultan especialmente útiles frente a acusaciones, desacuerdos o elevación del tono, pues contribuyen a disminuir la escalada y recuperar condiciones para el diálogo (Cascón Soriano, 2001; Rosenberg, 2006).
+    p.mb-4(data-aos="fade-right") Una secuencia práctica consiste en reconocer la emoción, identificar la necesidad asociada, realizar una pausa, revisar el objetivo de la conversación y elegir una respuesta proporcional. Estas acciones resultan especialmente útiles frente a acusaciones, desacuerdos o elevación del tono, pues contribuyen a disminuir la escalada y recuperar condiciones para el diálogo (Cascón Soriano, 2001; Rosenberg, 2006).
 
-    p.mb-5 En los procesos de concertación, la regulación de las emociones también contribuye a diferenciar el desacuerdo sobre un asunto de las reacciones personales que pueden surgir durante la negociación. Desde el enfoque de negociación basada en principios, Fisher et al. (1991) proponen separar a las personas del problema, de manera que las diferencias puedan abordarse sin convertir las relaciones personales en el centro de la controversia. Esto no significa desconocer las emociones, sino reconocer su influencia y evitar que dificulten el análisis conjunto de alternativas.
+    p.mb-5(data-aos="fade-left") En los procesos de concertación, la regulación de las emociones también contribuye a diferenciar el desacuerdo sobre un asunto de las reacciones personales que pueden surgir durante la negociación. Desde el enfoque de negociación basada en principios, Fisher et al. (1991) proponen separar a las personas del problema, de manera que las diferencias puedan abordarse sin convertir las relaciones personales en el centro de la controversia. Esto no significa desconocer las emociones, sino reconocer su influencia y evitar que dificulten el análisis conjunto de alternativas.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Escucha activa y comunicación asertiva
 
-    .row.justify-content-center.align-items-center.mb-0
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-8
         p.mb-4 La escucha activa supone atender al contenido del mensaje y procurar comprender las necesidades y preocupaciones que expresa la otra persona. Puede demostrarse mediante preguntas, parafraseo y verificación de la comprensión. A su vez, la comunicación asertiva permite expresar posiciones, necesidades y límites con claridad y respeto, evitando respuestas agresivas o pasivas (Rosenberg, 2006).
         p.mb-4 En la práctica, estas habilidades pueden aplicarse mediante acciones como preguntar antes de concluir, parafrasear para verificar la comprensión, diferenciar observaciones de juicios, expresar necesidades y límites de manera concreta y formular propuestas verificables. Su desarrollo favorece condiciones de confianza y cooperación necesarias para sostener procesos de diálogo y concertación (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
@@ -57,13 +57,13 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 La comunicación no violenta propone organizar el proceso comunicativo alrededor de cuatro componentes: observaciones, sentimientos, necesidades y peticiones (Rosenberg, 2006). Esta estructura permite describir una situación sin convertir la valoración de un comportamiento en una descalificación personal, reconocer sus efectos y formular solicitudes concretas. En escenarios de diálogo, este enfoque facilita transformar acusaciones generales en asuntos susceptibles de análisis y tratamiento.
     
-    p.mb-5 Por ejemplo, en lugar de afirmar “ustedes nunca cumplen”, puede identificarse el compromiso específico que no se ejecutó, describir el efecto generado, reconocer la necesidad relacionada y formular una petición concreta. De esta manera, la comunicación favorece la comprensión mutua y contribuye a gestionar las diferencias sin intensificar la confrontación (Rosenberg, 2006).
+    p.mb-5(data-aos="fade-right") Por ejemplo, en lugar de afirmar “ustedes nunca cumplen”, puede identificarse el compromiso específico que no se ejecutó, describir el efecto generado, reconocer la necesidad relacionada y formular una petición concreta. De esta manera, la comunicación favorece la comprensión mutua y contribuye a gestionar las diferencias sin intensificar la confrontación (Rosenberg, 2006).
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Negociación basada en intereses
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-8
         p.mb-4 La transformación constructiva de los conflictos requiere trascender las posiciones iniciales para identificar los intereses y necesidades que las sustentan. Esta lectura amplía las posibilidades de solución y permite construir alternativas que consideren los intereses legítimos de las partes, en lugar de limitar la negociación a demandas contrapuestas (Cascón Soriano, 2001; FIP y NIR, 2025).
         .bg1.p-4
@@ -71,7 +71,7 @@
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema4/5.png')
 
-    .row.justify-content-center.align-items-center.mb-0
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema4/6.png')
       .col-lg-8
@@ -92,7 +92,7 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 Los modelos de estilos conductuales pueden utilizarse como herramientas pedagógicas para favorecer el autoconocimiento y reflexionar sobre las tendencias que influyen en la manera de comunicarse e interactuar. El modelo DiSC describe patrones conductuales a partir de cuatro dimensiones generales: dominancia (D), influencia (i), estabilidad (S) y concienzudez (C), que permiten explorar diferentes tendencias de comportamiento e interacción (John Wiley & Sons, Inc., 2013).
 
-    p.mb-4 En este componente, DiSC se utiliza exclusivamente como herramienta pedagógica de autorreflexión, no como diagnóstico clínico ni como una etiqueta permanente sobre la personalidad. Su finalidad es que el aprendiz reconozca tendencias en su manera de responder ante situaciones de presión, desacuerdo, toma de decisiones o incertidumbre y pueda identificar ajustes que favorezcan una comunicación más flexible y efectiva en escenarios de diálogo y concertación (John Wiley & Sons, Inc., 2013).
+    p.mb-4(data-aos="fade-right") En este componente, DiSC se utiliza exclusivamente como herramienta pedagógica de autorreflexión, no como diagnóstico clínico ni como una etiqueta permanente sobre la personalidad. Su finalidad es que el aprendiz reconozca tendencias en su manera de responder ante situaciones de presión, desacuerdo, toma de decisiones o incertidumbre y pueda identificar ajustes que favorezcan una comunicación más flexible y efectiva en escenarios de diálogo y concertación (John Wiley & Sons, Inc., 2013).
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12
@@ -133,7 +133,7 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 De la reacción al diálogo: análisis de una situación sociolaboral
 
-    p.mb-5 #[b Escenario:] una comunidad y un grupo de trabajadores bloquean el acceso a una operación productiva porque consideran que la contratación de personal externo reduce sus oportunidades laborales. La gerencia necesita restablecer la operación, pero la confianza entre los actores se encuentra deteriorada.
+    p.mb-5(data-aos="fade-right") #[b Escenario:] una comunidad y un grupo de trabajadores bloquean el acceso a una operación productiva porque consideran que la contratación de personal externo reduce sus oportunidades laborales. La gerencia necesita restablecer la operación, pero la confianza entre los actores se encuentra deteriorada.
 
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-12

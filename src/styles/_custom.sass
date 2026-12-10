@@ -87,6 +87,7 @@ figcaption
     max-width: 100%
     max-height: 100%
 
+
 .bg1
   background-color: #FDF6F1
   @media (min-width: 992px)
@@ -106,14 +107,24 @@ figcaption
 .bg3
   background-color: #385F57
 
-
-
-
-
-
-
-
-
+.bg4
+  background: url('../assets/curso/tema6/fd6.png') center / cover no-repeat
+  overflow: hidden
+  transition: transform 0.3s ease
+.slyder__btn
+  background-color: #80221D
+  color: white
+.slib
+  @media (min-width: 992px) 
+    .row
+      align-items: center
+      justify-content: center
+    .col-lg-8 
+      flex: 0 0 auto
+      width: 45%
+    .col-lg-4
+      flex: 0 0 auto
+      width: 45%
 
 .bloque-texto-g
   &.color-terciario
@@ -126,10 +137,6 @@ figcaption
     background-color: #CBC9C0
   &.color-tt
     background-color: #F6DDC7
-
-
-
-
 
 .tit
   background-color: #F4DD7D
@@ -160,14 +167,14 @@ figcaption
   .img-infografica-b__item__dot
     &:before,
     &:after
-      background-color: red
+      background-color: #385F57
       opacity: 0.01
-.img-infografica.color-primario,
-.img-infografica-b.color-primario
-  .img-infografica__item__numero
-    color: black !important
 .tarjeta.color-acento-contenido
-  background-color: #0D2330
+  background-color: #FDF5E6
+  h4,
+  p,
+  p *
+    color: black !important
 
 .cajon.color-acento-botones
   background-color: #FEFCF2
@@ -265,26 +272,24 @@ figcaption
     flex: 0 0 auto
     width: 1%
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.acordion__accion__btn--b
+  background-color: #80221D
+  transition: all 0.3s ease-out
+  border:#80221D
+  color: white
+.acordion__activo
+  background-color: #F4DD7D !important
+  transition: all 0.3s ease-out
+  h3
+    color: $color-sistema-texto !important
+.tarjeta--grey
+  border-radius: 20px
+  background-color: #70C3B7
+  h3
+    color: $color-sistema-texto
+.acordion.press .acordion__activo .acordion__accion__btn--b
+  background-color: #80221D
+  color: white
 
 
 //////////////////////////////////////TABLAS////////////////////////////////////
@@ -317,7 +322,8 @@ figcaption
   //tbody td:first-child
     font-weight: bold
   
-  &.tab1
+  &.tab1,
+  &.tab4
     th:nth-child(1)
       width: 20%
     th:nth-child(2)
@@ -333,3 +339,4 @@ figcaption
       width: 28%
     th:nth-child(4)
       width: 28%
+

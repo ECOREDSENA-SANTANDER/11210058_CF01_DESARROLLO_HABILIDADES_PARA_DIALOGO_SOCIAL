@@ -7,13 +7,13 @@
         span 2
       h1 Brújula del diálogo: cinco focos para orientar la concertación
 
-    .row.mb-5
+    .row.mb-5(data-aos="fade-right")
       .col-lg-12
         img(src='@/assets/curso/tema2/1.svg')
 
-    p.mb-5 La brújula del diálogo es una herramienta metodológica que orienta el abordaje constructivo de las tensiones y permite reconocer qué condiciones deben fortalecerse para facilitar la concertación. Su enfoque se relaciona con la comprensión positiva del conflicto propuesta por Cascón Soriano (2001) y Jares (1999), según la cual su transformación requiere desarrollar capacidades para analizar las situaciones, favorecer la comunicación y construir respuestas no violentas frente a las diferencias.
+    p.mb-5(data-aos="fade-left") La brújula del diálogo es una herramienta metodológica que orienta el abordaje constructivo de las tensiones y permite reconocer qué condiciones deben fortalecerse para facilitar la concertación. Su enfoque se relaciona con la comprensión positiva del conflicto propuesta por Cascón Soriano (2001) y Jares (1999), según la cual su transformación requiere desarrollar capacidades para analizar las situaciones, favorecer la comunicación y construir respuestas no violentas frente a las diferencias.
 
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-8
         p.mb-3 La brújula se organiza en cinco focos: generar confianza, focalizar el conflicto, liberar tensiones, decantar el diálogo y aplicar habilidades blandas. Generar confianza busca crear condiciones de seguridad y reconocimiento entre los actores; focalizar permite delimitar el conflicto y diferenciar hechos, percepciones e intereses; y liberar tensiones favorece la gestión emocional para evitar que las reacciones dificulten la conversación. Estos elementos guardan relación con la comunicación empática y la identificación de sentimientos y necesidades propuestas por Rosenberg (2006).
         p.mb-3 Decantar el diálogo implica organizar la información, identificar coincidencias, precisar diferencias y concentrar la conversación en aquellos asuntos sobre los cuales es posible construir alternativas. A su vez, la aplicación de habilidades blandas integra escucha activa, empatía, asertividad, autorregulación, comunicación y negociación. La relevancia de la confianza, la cooperación y el reconocimiento de intereses compartidos también se evidencia en las experiencias del Swedish Workplace Programme (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
@@ -21,41 +21,41 @@
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema2/2.png')
 
-    .tit.mb-5(data-aos="fade-right")
+    .tit.mb-5(data-aos="fade-left")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Brújula del diálogo: cinco focos para orientar la concertación
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
+    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-12
-        ImagenInfografica.color-primario.text-white
+        ImagenInfografica.color-primario.text-black
           template(v-slot:imagen)
             img(src='@/assets/curso/tema2/3.jpg')
           .tarjeta.color-acento-contenido.p-4(x="22.5%" y="12%" numero="")
-            h4.mb-0 Generar confianza
+            h4.mb-4 Generar confianza
             p.mb-0 #[b Pregunta orientadora:]
             p.mb-4 ¿Las partes perciben coherencia, transparencia y seguridad para dialogar?
             p.mb-0 #[b Aplicación práctica:]
             p.mb-0 cumplir compromisos, compartir información pertinente y establecer reglas de interacción.
           .tarjeta.color-acento-contenido.p-4(x="15%" y="73%" numero="")
-            h4.mb-0 Focalizar el conflicto
+            h4.mb-4 Focalizar el conflicto
             p.mb-0 #[b Pregunta orientadora:]
             p.mb-4 ¿Cuál es el problema central que debe resolverse?
             p.mb-0 #[b Aplicación práctica:]
             p.mb-0 separar hechos de percepciones, delimitar el alcance y reconocer intereses.
           .tarjeta.color-acento-contenido.p-4(x="78.5%" y="12.4%" numero="")
-            h4.mb-0 Liberar tensiones
+            h4.mb-4 Liberar tensiones
             p.mb-0 #[b Pregunta orientadora:]
             p.mb-4 ¿La intensidad emocional permite conversar de manera constructiva?
             p.mb-0 #[b Aplicación práctica:]
             p.mb-0 regular impulsos, reconocer emociones y reducir respuestas defensivas.
           .tarjeta.color-acento-contenido.p-4(x="85%" y="73%" numero="")
-            h4.mb-0 Decantar el diálogo
+            h4.mb-4 Decantar el diálogo
             p.mb-0 #[b Pregunta orientadora:]
             p.mb-4 ¿Qué coincidencias, acuerdos parciales y asuntos pendientes existen?
             p.mb-0 #[b Aplicación práctica:]
             p.mb-0 sintetizar, organizar información y convertir avances en compromisos.
           .tarjeta.color-acento-contenido.p-4(x="50%" y="76%" numero="")
-            h4.mb-0 Habilidades blandas
+            h4.mb-4 Habilidades blandas
             p.mb-0 #[b Pregunta orientadora:]
             p.mb-4 ¿Cómo se está comunicando y relacionando cada actor?
             p.mb-0 #[b Aplicación práctica:]
@@ -81,9 +81,9 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 La confianza constituye una condición esencial para sostener procesos de diálogo y cooperación. Se fortalece cuando existe coherencia entre lo expresado y las actuaciones, se dispone de información suficiente y los actores perciben transparencia y cumplimiento de los compromisos. Las experiencias del Swedish Workplace Programme destacan la confianza, la cooperación y la construcción de relaciones de valor como elementos relevantes para mejorar el relacionamiento entre los actores del mundo laboral (Fundación Ideas para la Paz y Näringslivets Internationella Råd, 2025; Pontificia Universidad Javeriana y NIR, 2024).
 
-    p.mb-5 En una mesa de diálogo, generar confianza supone reconocer antecedentes, establecer reglas claras, asumir compromisos posibles y comunicar oportunamente las restricciones que puedan afectar su cumplimiento. Como práctica de aplicación, antes de abordar una negociación compleja conviene identificar qué situaciones han fortalecido o debilitado la relación y acordar acciones pequeñas y verificables, como entregar información en una fecha determinada, respetar los turnos de palabra, registrar los compromisos y establecer canales de comunicación.
+    p.mb-5(data-aos="fade-right") En una mesa de diálogo, generar confianza supone reconocer antecedentes, establecer reglas claras, asumir compromisos posibles y comunicar oportunamente las restricciones que puedan afectar su cumplimiento. Como práctica de aplicación, antes de abordar una negociación compleja conviene identificar qué situaciones han fortalecido o debilitado la relación y acordar acciones pequeñas y verificables, como entregar información en una fecha determinada, respetar los turnos de palabra, registrar los compromisos y establecer canales de comunicación.
 
-    .tit.mb-5(data-aos="fade-right")
+    .tit.mb-5(data-aos="fade-left")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Focalizar el conflicto
 
@@ -110,13 +110,13 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 Las emociones forman parte del conflicto y pueden aportar información sobre necesidades, preocupaciones y experiencias de los actores. No obstante, una elevada intensidad emocional puede dificultar la escucha y la búsqueda de alternativas. La comunicación no violenta propone reconocer las observaciones, sentimientos, necesidades y peticiones presentes en la interacción, favoreciendo formas de comunicación más conscientes y empáticas (Rosenberg, 2006).
     
-    p.mb-5 Liberar tensiones no significa eliminar las emociones ni desconocer el desacuerdo, sino crear condiciones para evitar su escalamiento y recuperar la capacidad de diálogo. Algunas acciones útiles son realizar una pausa, regular el tono de voz, escuchar sin interrumpir, parafrasear lo expresado, reconocer las emociones sin descalificarlas y formular preguntas abiertas. Estas prácticas favorecen la autorregulación y permiten regresar progresivamente al análisis de la situación.
+    p.mb-5(data-aos="fade-left") Liberar tensiones no significa eliminar las emociones ni desconocer el desacuerdo, sino crear condiciones para evitar su escalamiento y recuperar la capacidad de diálogo. Algunas acciones útiles son realizar una pausa, regular el tono de voz, escuchar sin interrumpir, parafrasear lo expresado, reconocer las emociones sin descalificarlas y formular preguntas abiertas. Estas prácticas favorecen la autorregulación y permiten regresar progresivamente al análisis de la situación.
 
     .tit.mb-5(data-aos="fade-right")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Decantar el diálogo
 
-    .row.justify-content-center.align-items-center.mb-0
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-8
         p.mb-4 El diálogo requiere transformar el intercambio de información en elementos que permitan avanzar hacia decisiones y acuerdos. Las experiencias de cooperación sociolaboral asociadas al Swedish Workplace Programme resaltan la importancia del diálogo y la colaboración para fortalecer relaciones constructivas entre los actores (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024). Decantar implica, en este sentido, organizar lo conversado y hacer visibles los avances alcanzados.
         p.mb-0 Después de una conversación extensa, resulta útil sintetizar los asuntos tratados, distinguir acuerdos y desacuerdos, precisar los temas pendientes e identificar las coincidencias que pueden convertirse en decisiones verificables. Una síntesis compartida permite comprobar que las partes comprendieron de manera similar lo conversado y facilita establecer qué se acordó, qué continúa pendiente, quién asumirá cada compromiso y cuál será el siguiente paso.
@@ -137,9 +137,9 @@
           .bloque-texto-g__texto.p-lg-5.p-4
             p.mb-0 Las habilidades blandas atraviesan los diferentes momentos de la brújula del diálogo y permiten sostener conversaciones difíciles sin convertir las diferencias en ataques personales. La escucha empática y la expresión clara de necesidades constituyen elementos relevantes para establecer relaciones comunicativas respetuosas (Rosenberg, 2006). Asimismo, la cooperación, la confianza y la construcción conjunta constituyen elementos relevantes en experiencias de diálogo sociolaboral (FIP y NIR, 2025; Pontificia Universidad Javeriana y NIR, 2024).
 
-    p.mb-5 En este componente, estas capacidades comprenden escucha activa, empatía, asertividad, liderazgo, trabajo en equipo, manejo de objeciones y orientación de grupos. Su aplicación permite comprender perspectivas diferentes, expresar desacuerdos respetuosamente, gestionar las propias respuestas y favorecer la búsqueda conjunta de alternativas. Por ello, no constituyen un momento aislado de la brújula, sino capacidades transversales que acompañan la generación de confianza, la focalización del conflicto, la gestión de tensiones y la construcción de acuerdos.
+    p.mb-5(data-aos="fade-right") En este componente, estas capacidades comprenden escucha activa, empatía, asertividad, liderazgo, trabajo en equipo, manejo de objeciones y orientación de grupos. Su aplicación permite comprender perspectivas diferentes, expresar desacuerdos respetuosamente, gestionar las propias respuestas y favorecer la búsqueda conjunta de alternativas. Por ello, no constituyen un momento aislado de la brújula, sino capacidades transversales que acompañan la generación de confianza, la focalización del conflicto, la gestión de tensiones y la construcción de acuerdos.
 
-    .tit.mb-5(data-aos="fade-right")
+    .tit.mb-5(data-aos="fade-left")
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Mito vs. realidad del diálogo social
 
