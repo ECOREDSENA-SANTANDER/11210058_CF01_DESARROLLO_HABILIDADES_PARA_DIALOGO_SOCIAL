@@ -22,7 +22,7 @@
       .col-lg-12
         figure
           .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/9NZFDCkE1Vg?si=Dxk8MbKD4r4-S7NM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+            iframe(width="560" height="315" src="https://www.youtube.com/embed/9NZFDCkE1Vg?si=Dxk8MbKD4r4-S7NM" title="Video. Herramientas para el diálogo social" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Herramientas para el diálogo social
 
 

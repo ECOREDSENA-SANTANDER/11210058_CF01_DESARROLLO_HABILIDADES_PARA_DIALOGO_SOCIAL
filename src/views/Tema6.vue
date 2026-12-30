@@ -386,7 +386,7 @@
                   ul.lista-ul
                     li.d-flex.mb-0 
                       i.lista-ul__vineta
-                      p.mb-0 La situación problemática se describe mediante hechos    verificables, evitando juicios o descalificaciones.
+                      p.mb-0 La situación problemática se describe mediante hechos verificables, evitando juicios o descalificaciones.
                     li.d-flex.mb-0 
                       i.lista-ul__vineta
                       p.mb-0 Se diferencian hechos, percepciones, posiciones e intereses relevantes para el análisis.
