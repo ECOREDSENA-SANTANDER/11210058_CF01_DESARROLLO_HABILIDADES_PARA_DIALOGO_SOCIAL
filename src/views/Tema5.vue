@@ -117,7 +117,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="Pódcast: del reclamo al acuerdo: compromisos que sí se pueden cumplir"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/PodcastCF1-11210058.mp3')"
               ).mb-0
                 p.mb-0 
 
